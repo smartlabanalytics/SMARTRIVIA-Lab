@@ -12,6 +12,10 @@
       ['Overview','Tổng quan','index.html#about'],['Our story','Lịch sử hình thành','about.html'],['News','Tin tức','news.html'],['Founders & Academic Leadership','Nhà sáng lập và lãnh đạo học thuật','founder.html'],['Achievements','Thành tích','catalog.html?section=achievements'],['Recognition','Ghi nhận','catalog.html?section=recognition'],['Portfolio','Hồ sơ năng lực','catalog.html?section=portfolio'],['Mentors','Cố vấn','mentors.html'],['Members & Alumni','Thành viên và cựu học viên','people.html'],['Supervision','Hướng dẫn','supervision.html'],['Partners','Đối tác','catalog.html?section=partners']]],
     ['research','Research','Nghiên cứu',[
       ['Overview','Tổng quan','index.html#research'],['Research Areas & Methods','Lĩnh vực và phương pháp','research.html'],['Research Projects','Dự án nghiên cứu','projects.html'],['Publications','Công trình','publications.html'],['Open Science','Khoa học mở','catalog.html?section=open']]],
+    ['knowledge','Knowledge','Tri thức',[
+      ['Knowledge Hub','Kho tri thức','knowledge.html'],
+      ['Research Methods','Phương pháp nghiên cứu','knowledge.html?section=methods'],
+      ['Paper Insights','Góc bình luận khoa học','knowledge.html?section=papers']]],
     ['academy','Academy','Đào tạo',[
       ['Overview','Tổng quan','index.html#academy'],['Short Courses & Mentorship','Khóa học và đồng hành','mentorship.html'],['Training Catalogue','Danh mục đào tạo','catalog.html?section=academy'],['PhD & DBA Inquiry','Tư vấn PhD & DBA','mentorship-inquiry.html'],['Coaching','Cố vấn cá nhân','catalog.html?section=coaching'],['Admissions 2027','Tuyển sinh 2027','admissions-2027.html'],['Certificate & Recommendation Requests','Yêu cầu chứng nhận và thư giới thiệu','student-services/index.html'],['Certificate Verification','Tra cứu chứng nhận','verify.html']]],
     ['consulting','Consulting','Tư vấn',[
@@ -53,7 +57,7 @@
           const sum=document.createElement('summary');sum.textContent=t(en,vi);d.append(sum);
           const panel=document.createElement('div');panel.className='sl-mega-panel';
           for(const [a,b,url] of links){const l=document.createElement('a');l.href=new URL(url,base);l.textContent=t(a,b);
-            if(l.pathname===location.pathname&&((url==='news.html')||(l.search===location.search&&l.hash===location.hash))){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
+            if(l.pathname===location.pathname&&((url==='news.html')||(url==='knowledge.html' && new URLSearchParams(location.search).has('article'))||(l.search===location.search&&l.hash===location.hash))){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
             panel.append(l);}
           d.append(panel);nav.append(d);
           d.addEventListener('toggle',()=>{if(d.open)nav.querySelectorAll('details[open]').forEach(x=>{if(x!==d)x.open=false})});

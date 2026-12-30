@@ -1,0 +1,184 @@
+﻿id,section,format,topic,level,date,title_en,title_vi,summary_en,summary_vi,body_en,body_vi,author_en,author_vi,source_citation,source_url,resource_url,image,image_alt_en,image_alt_vi,status
+guide-htmt,methods,guide,sem,intro,2026-12-30,HTMT: check discriminant validity before testing paths,HTMT: kiểm tra giá trị phân biệt trước kiểm định đường dẫn,A practical reading guide for reflective measurement models.,Hướng dẫn đọc chỉ số HTMT đối với mô hình đo lường phản ánh.,"## Start with the constructs
+Define the conceptual boundaries of the constructs and examine whether indicators measure distinct ideas. HTMT is a diagnostic, not a substitute for a defensible measurement theory.
+
+## Work through the results
+Inspect the HTMT matrix for each pair of reflectively measured constructs. Commonly discussed reference values are 0.85 and 0.90; choose and justify a criterion for the study. If using inference, report the confidence interval, threshold and bootstrap settings.
+
+## When overlap appears
+Return to item wording and construct definitions. Investigate whether the model should retain, combine or revise constructs. Avoid dropping indicators only to turn a warning into a passing result. Report the rationale for any changes.
+
+## Check your software
+Software implementations may differ from the original formula. Record the version and procedure, and consult its documentation.","## Bắt đầu từ định nghĩa khái niệm
+Xác định ranh giới lý thuyết của các cấu trúc và xem các chỉ báo có đo những ý tưởng khác nhau hay không. HTMT là công cụ chẩn đoán, không thay thế lý thuyết đo lường.
+
+## Đọc kết quả theo trình tự
+Kiểm tra ma trận HTMT cho từng cặp cấu trúc phản ánh. Hai giá trị tham khảo thường được thảo luận là 0,85 và 0,90; cần chọn, giải thích tiêu chí phù hợp với nghiên cứu. Nếu dùng suy luận thống kê, báo cáo khoảng tin cậy, ngưỡng và cấu hình bootstrap.
+
+## Khi hai cấu trúc bị chồng lấn
+Quay lại câu hỏi khảo sát và định nghĩa khái niệm. Xem xét liệu cần giữ, hợp nhất hay sửa mô hình. Không loại chỉ báo chỉ để làm cho kết quả vượt ngưỡng. Giải thích mọi thay đổi.
+
+## Kiểm tra phần mềm
+Công thức triển khai trong phần mềm có thể khác công thức ban đầu. Ghi phiên bản, quy trình và đối chiếu tài liệu hướng dẫn.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,SmartPLS documentation — Discriminant validity assessment and HTMT (consulted 30 Dec 2026).,https://smartpls.com/documentation/algorithms-and-techniques/validity-and-model-fit/discriminant-validity-assessment/,,,,,published
+guide-fsqca,methods,guide,qca,intermediate,2026-12-30,fsQCA: from calibration to configurations,fsQCA: từ hiệu chỉnh tập hợp đến cấu hình điều kiện,A decision-oriented workflow for transparent set-theoretic analysis.,Quy trình thực hành để phân tích tập hợp có cơ sở và minh bạch.,"## Define the sets
+Specify a substantively meaningful outcome and conditions. Decide which cases belong to the population and why each condition is relevant. Avoid adding conditions simply because they are available.
+
+## Calibrate before comparing configurations
+Explain the meaning of the membership anchors using theory, evidence or context. Record how raw observations become membership scores and test plausible alternative anchors.
+
+## Interpret necessity and sufficiency
+Check necessity separately, then create and analyze the truth table for sufficiency. Explain frequency and consistency criteria and the assumptions used for minimization. Distinguish consistency from coverage.
+
+## Report sensitivity
+Compare reasonable analytical choices, inspect relevant cases, and analyze the presence and absence of the outcome separately. A configuration is not automatically a causal effect or a predictive model.","## Định nghĩa các tập hợp
+Xác định kết quả và điều kiện có ý nghĩa thực tiễn. Giải thích trường hợp nào thuộc tổng thể và vì sao mỗi điều kiện cần thiết cho câu hỏi nghiên cứu. Không thêm điều kiện chỉ vì có sẵn dữ liệu.
+
+## Hiệu chỉnh trước khi so sánh cấu hình
+Giải thích ý nghĩa các điểm neo dựa trên lý thuyết, bằng chứng hoặc bối cảnh. Ghi cách chuyển giá trị quan sát thành mức độ thành viên và thử các điểm neo thay thế hợp lý.
+
+## Diễn giải điều kiện cần và đủ
+Kiểm tra tính cần riêng, sau đó lập và phân tích bảng sự thật để đánh giá tính đủ. Giải thích ngưỡng tần suất, nhất quán và giả định khi tối giản. Phân biệt nhất quán với độ bao phủ.
+
+## Báo cáo độ nhạy
+So sánh các lựa chọn phân tích hợp lý, xem xét những trường hợp liên quan và phân tích riêng sự hiện diện với sự vắng mặt của kết quả. Một cấu hình không tự động là hiệu ứng nhân quả hay mô hình dự báo.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,"Charles C. Ragin — fs/QCA software and manual resources, University of California, Irvine.",https://sites.socsci.uci.edu/~cragin/fsQCA/software,,,,,published
+guide-mcdm,methods,guide,mcdm,intermediate,2026-12-30,MCDM: from decision problem to robust ranking,MCDM: từ bài toán quyết định đến xếp hạng vững,"A framework for structuring criteria, weights and uncertainty.","Khung thiết kế tiêu chí, trọng số và xử lý bất định.","## Structure the decision first
+Identify the decision maker, alternatives, constraints and what a good decision means. Specify whether each criterion should be maximized or minimized. Exclude duplicated criteria unless their relationship is justified.
+
+## Choose a method that answers the question
+Weighting, influence mapping and alternative ranking address different questions. AHP or BWM may be used for preference elicitation; DEMATEL describes influence relationships; ranking methods combine criteria under specific assumptions. Fuzzy representations can express judgment uncertainty, but do not eliminate subjectivity.
+
+## Check robustness
+Vary plausible weights, normalization and aggregation assumptions. Compare alternative rankings and inspect rank reversals. Explain whether uncertainty would change the recommended action.
+
+## Communicate the decision
+Report criteria definitions, expert selection, judgments, computations, sensitivity and the practical implications. Publish synthetic or authorized data and code where possible.","## Cấu trúc bài toán trước khi tính
+Xác định người ra quyết định, phương án, ràng buộc và tiêu chí của một quyết định tốt. Xác định rõ mỗi tiêu chí cần tối đa hóa hay tối thiểu hóa. Tránh trùng lặp tiêu chí nếu chưa có giải thích.
+
+## Chọn phương pháp theo câu hỏi
+Xác định trọng số, mô hình hóa ảnh hưởng và xếp hạng là các nhiệm vụ khác nhau. AHP hoặc BWM có thể dùng để khai thác sở thích; DEMATEL mô tả quan hệ ảnh hưởng; phương pháp xếp hạng tổng hợp tiêu chí theo những giả định riêng. Biểu diễn mờ có thể phản ánh bất định của đánh giá nhưng không loại bỏ tính chủ quan.
+
+## Kiểm tra độ vững
+Thay đổi trọng số trong phạm vi hợp lý, phương pháp chuẩn hóa và giả định tổng hợp. So sánh xếp hạng và kiểm tra đảo hạng. Giải thích bất định có làm thay đổi khuyến nghị hay không.
+
+## Truyền đạt kết quả
+Báo cáo định nghĩa tiêu chí, cách lựa chọn chuyên gia, đánh giá, phép tính, độ nhạy và hàm ý thực tiễn. Chia sẻ dữ liệu mô phỏng hoặc được phép sử dụng và mã khi phù hợp.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,"Background reading: Quantitative Methods, section 2.6, Multi-criteria Decision Making (Springer).",https://link.springer.com/chapter/10.1007/978-3-030-26626-4_2,,,,,published
+analysis-explanation-prediction,methods,analysis,analytics,intermediate,2026-12-30,Explanation is not the same as prediction,Giải thích không đồng nghĩa với dự báo,Why a strong explanatory model must still face out-of-sample evaluation.,Vì sao mô hình có sức giải thích tốt vẫn cần đánh giá ngoài mẫu.,"## Two distinct objectives
+A model that helps investigate why constructs relate is not necessarily the model that will predict new observations best. Specify which scientific or practical objective is primary before selecting metrics.
+
+## A hypothetical example
+A study may show a high in-sample R² yet perform worse than a simple baseline on a held-out sample. The result would be a warning about generalization, not automatic proof that the theory is wrong. Conversely, accurate forecasts do not by themselves establish causal effects.
+
+## Recommended design
+Predefine the resampling strategy; fit preprocessing and model parameters on training data only; reserve a fair evaluation sample or use appropriate cross-validation. Compare relevant benchmarks and report prediction error alongside explanatory evidence where warranted.
+
+## Going further
+A hybrid PLS-SEM–ANN study should compare models under identical data splits and avoid tuning on the final test set. Treat artificial neural networks as a prediction tool, not as independent proof of theoretical hypotheses.","## Hai mục tiêu khác nhau
+Mô hình giúp tìm hiểu vì sao các khái niệm liên hệ với nhau chưa chắc dự báo tốt nhất trên quan sát mới. Hãy xác định mục tiêu khoa học hoặc thực tiễn chủ đạo trước khi chọn chỉ tiêu.
+
+## Ví dụ giả định
+Một nghiên cứu có thể có R² trong mẫu cao nhưng dự báo kém hơn mô hình cơ sở đơn giản trên tập giữ lại. Kết quả này cảnh báo về khả năng khái quát, không tự động chứng minh lý thuyết sai. Ngược lại, dự báo chính xác không tự nó xác lập hiệu ứng nhân quả.
+
+## Thiết kế đề xuất
+Xác định trước chiến lược chia mẫu; chỉ học tiền xử lý và tham số trên dữ liệu huấn luyện; dành tập đánh giá công bằng hoặc kiểm định chéo phù hợp. So sánh mô hình cơ sở và báo cáo sai số dự báo bên cạnh bằng chứng giải thích khi cần.
+
+## Mở rộng
+Nghiên cứu kết hợp PLS-SEM–ANN nên so sánh các mô hình trên cùng cách chia dữ liệu và không tối ưu dựa trên tập kiểm định cuối. ANN là công cụ dự báo, không phải bằng chứng độc lập để xác nhận giả thuyết lý thuyết.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,SmartPLS documentation — PLSpredict: Assessing Predictive Power in PLS-SEM.,https://smartpls.com/documentation/algorithms-and-techniques/prediction-and-segmentation/predict/,,,,,published
+infographic-evidence-map,methods,infographic,design,intro,2026-12-30,"Research design: match questions, evidence and claims","Thiết kế nghiên cứu: kết nối câu hỏi, bằng chứng và kết luận",An original visual checklist for choosing an analysis strategy.,Sơ đồ kiểm tra tự thiết kế để chọn chiến lược phân tích.,"## Use the map before collecting data
+Write one clear research question. Identify the type of conclusion that would answer it, the relevant data and assumptions, and the evaluation that would support that conclusion.
+
+## Use the map again before submission
+Check consistency between the conclusion and evidence. Explain the population, measurement, comparison or validation design, and remaining uncertainty. Where several questions coexist, report each analytical strategy separately.
+
+## Note
+This is an original educational diagram, not an excerpt from a published article or a universal decision tree.","## Dùng sơ đồ trước khi thu thập dữ liệu
+Viết một câu hỏi nghiên cứu rõ ràng. Xác định dạng kết luận cần đạt, dữ liệu và giả định liên quan, cùng phương pháp đánh giá để hỗ trợ kết luận đó.
+
+## Dùng lại trước khi nộp bài
+Kiểm tra tính nhất quán giữa kết luận và bằng chứng. Giải thích tổng thể, phép đo, thiết kế so sánh hoặc kiểm định và bất định còn lại. Nếu có nhiều câu hỏi, báo cáo từng chiến lược phân tích riêng.
+
+## Lưu ý
+Đây là sơ đồ giáo dục tự thiết kế, không trích từ bài báo và không phải cây quyết định áp dụng cho mọi nghiên cứu.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,Original educational illustration prepared for the Knowledge Hub.,,,assets/knowledge/research-evidence-map.png,"Original bilingual diagram: research question, evidence and defensible claim.","Sơ đồ song ngữ tự thiết kế: câu hỏi, bằng chứng và kết luận có cơ sở.",published
+video-smartpls-start,methods,video,sem,intro,2026-12-30,SmartPLS 4: getting started with a first model,SmartPLS 4: bắt đầu với mô hình đầu tiên,"External tutorial by James Gaskin; practice workspace, data import and basic model setup.","Video bên ngoài của James Gaskin: thực hành workspace, nhập dữ liệu và thiết lập mô hình cơ bản.","## Learning goals
+Use the linked tutorial to become familiar with the software workflow and the location of key outputs. The video is hosted by its creator on YouTube; it is not a SMARTRIVIA Lab recording.
+
+## Practice after viewing
+Create a small synthetic dataset, import it, specify a simple model and inspect your indicators and path structure. Document your settings and note what each output can and cannot establish.
+
+## Important distinction
+Learning to use a software interface is not the same as learning to design a valid research study. Refer to methodological guidance for substantive interpretation.","## Mục tiêu học tập
+Dùng video được liên kết để làm quen quy trình phần mềm và vị trí các kết quả chính. Video do tác giả đăng trên YouTube; không phải video của SMARTRIVIA Lab.
+
+## Thực hành sau khi xem
+Tạo tập dữ liệu mô phỏng nhỏ, nhập dữ liệu, định danh mô hình đơn giản và kiểm tra chỉ báo cùng cấu trúc đường dẫn. Ghi lại thiết lập và điều mỗi kết quả có hoặc không thể chứng minh.
+
+## Phân biệt quan trọng
+Biết sử dụng giao diện phần mềm không đồng nghĩa với thiết kế nghiên cứu hợp lệ. Tham khảo hướng dẫn phương pháp để diễn giải kết quả có cơ sở.",Curated external video • James Gaskin,Video bên ngoài được tuyển chọn • James Gaskin,"James Gaskin, SmartPLS 4 Tutorial Guide 1: Getting started (YouTube, 2023).",https://www.youtube.com/watch?v=duZ_m-G_hlU,https://www.youtube.com/watch?v=duZ_m-G_hlU,,,,published
+document-prisma-2020,methods,document,review,intro,2026-12-30,PRISMA 2020: reporting checklist for systematic reviews,PRISMA 2020: checklist báo cáo tổng quan hệ thống,Official checklist and flow diagram resources from the PRISMA statement team.,Tài liệu checklist và sơ đồ chính thức của nhóm PRISMA.,"## What it helps you document
+Use the official reporting resources to communicate your review question, eligibility criteria, search and selection process, and synthesis. The linked PRISMA site provides the checklist and flow diagram templates.
+
+## What it does not do
+Reporting standards improve transparency; checking an item does not establish that the review design is unbiased or methodologically strong.
+
+## Practical use
+Draft the review protocol and record your decisions before screening. Maintain an audit trail of exclusions, and use the official checklist during manuscript preparation. Cite the original statement when using its materials.","## Giúp báo cáo điều gì
+Dùng tài liệu báo cáo chính thức để truyền đạt câu hỏi tổng quan, tiêu chí lựa chọn, quá trình tìm kiếm và sàng lọc cùng phương pháp tổng hợp. Website PRISMA được liên kết cung cấp biểu mẫu checklist và sơ đồ.
+
+## Không thay thế điều gì
+Chuẩn báo cáo tăng minh bạch; tích đủ một mục không chứng minh thiết kế tổng quan không chệch hay có chất lượng phương pháp cao.
+
+## Cách dùng thực tế
+Lập đề cương tổng quan và ghi các quyết định trước sàng lọc. Lưu dấu vết lý do loại trừ và dùng checklist chính thức khi viết bản thảo. Trích dẫn tuyên bố gốc khi sử dụng tài liệu.",Curated external resource • PRISMA Statement,Tài liệu bên ngoài được tuyển chọn • PRISMA Statement,"PRISMA Statement — PRISMA 2020 statement, checklist and flow diagram.",https://www.prisma-statement.org/prisma-2020,https://www.prisma-statement.org/prisma-2020-checklist,,,,published
+review-henseler-2015,papers,review,sem,intermediate,2026-12-30,Henseler et al. (2015): why HTMT changed discriminant validity assessment,Henseler và cộng sự (2015): vì sao HTMT thay đổi đánh giá giá trị phân biệt,"Reading note: the contribution is a more sensitive measurement diagnostic, not permission to ignore theory.","Góc nhìn: đóng góp là công cụ chẩn đoán đo lường nhạy hơn, không phải cách bỏ qua lý thuyết.","## Research question and approach
+The authors investigate shortcomings of familiar discriminant-validity diagnostics in variance-based SEM. Their simulations contrast those approaches with a correlation-ratio measure called HTMT.
+
+## Contribution
+The paper puts a more informative diagnostic at the center of the measurement assessment. It offers a basis for identifying overlap between reflective constructs that older checks may miss under the examined conditions.
+
+## Critical perspective
+The simulations are evidence for the situations evaluated, not a universal guarantee. A threshold passed mechanically cannot repair unclear construct definitions or poor item design. We should also distinguish the original measure from modified implementations.
+
+## Application and next questions
+In behavioral and management surveys, report the criterion, examine overlapping items and justify revisions. A useful follow-up study could test how measurement overlap affects structural estimates or prediction across different samples and instruments.
+
+## Scope of this note
+This is an independently written reading note based on the identified open-access article and its stated results, not a formal peer review or an author endorsement.","## Câu hỏi và cách tiếp cận
+Nhóm tác giả xem xét hạn chế của các chẩn đoán giá trị phân biệt quen thuộc trong SEM dựa trên phương sai. Nghiên cứu mô phỏng đối chiếu các cách kiểm tra này với một tỷ số tương quan gọi là HTMT.
+
+## Đóng góp
+Bài báo đưa một công cụ chẩn đoán giàu thông tin hơn vào quá trình đánh giá đo lường. Nó giúp phát hiện sự chồng lấn giữa các cấu trúc phản ánh mà các cách kiểm tra cũ có thể bỏ sót trong những bối cảnh được khảo sát.
+
+## Góc nhìn phản biện
+Bằng chứng mô phỏng chỉ bao quát các tình huống được đánh giá; không bảo đảm cho mọi trường hợp. Đạt ngưỡng một cách máy móc không khắc phục được định nghĩa khái niệm mơ hồ hoặc thiết kế chỉ báo yếu. Cần phân biệt chỉ số gốc với các biến thể triển khai.
+
+## Ứng dụng và hướng tiếp theo
+Trong khảo sát hành vi và quản trị, báo cáo tiêu chí, xem xét các chỉ báo chồng lấn và giải thích điều chỉnh. Một hướng mở rộng hữu ích là khảo sát ảnh hưởng của chồng lấn đo lường đến hệ số cấu trúc hoặc khả năng dự báo ở các mẫu và công cụ đo khác nhau.
+
+## Phạm vi bình luận
+Đây là ghi chú đọc bài độc lập dựa trên bài báo truy cập mở và kết quả được trình bày, không phải phản biện tạp chí chính thức hay ý kiến của tác giả gốc.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,"Henseler, J., Ringle, C. M., & Sarstedt, M. (2015). A new criterion for assessing discriminant validity in variance-based structural equation modeling. Journal of the Academy of Marketing Science, 43, 115–135. DOI: 10.1007/s11747-014-0403-8.",https://doi.org/10.1007/s11747-014-0403-8,,,,,published
+review-shmueli-2019,papers,review,analytics,advanced,2026-12-30,Shmueli et al. (2019): predictive evaluation in PLS-SEM,Shmueli và cộng sự (2019): đánh giá khả năng dự báo trong PLS-SEM,Reading note: separate explanatory performance from forecasting generalization.,Góc nhìn: tách biệt sức giải thích và khả năng khái quát dự báo.,"## Research focus
+The article raises a mismatch between the predictive framing of PLS-SEM and the metrics commonly used to evaluate structural models. PLSpredict provides a holdout-oriented way to assess predictions for observations not used in estimation.
+
+## Contribution
+The methodological message is to evaluate generalization, not only how well a model accounts for variability in the data used to fit it. This motivates meaningful comparisons with simpler prediction benchmarks.
+
+## Critical perspective
+Cross-validation is useful only if the entire evaluation pipeline prevents information leakage. Model selection, missing-value handling and scaling must respect training and evaluation boundaries. The appropriateness of the prediction target and validation design depends on the application.
+
+## Application and next questions
+In a hybrid SEM–ANN project, define the target, holdout or folds and baseline up front. Consider comparing calibration, error distributions and performance across populations or later periods. A predictive advantage alone does not establish a causal mechanism.
+
+## Scope of this note
+This discussion is based on the article abstract and associated SmartPLS documentation. It is a preliminary reading perspective, not a complete full-text appraisal or formal peer review.","## Trọng tâm nghiên cứu
+Bài báo đặt vấn đề giữa định hướng dự báo của PLS-SEM và các chỉ tiêu thường dùng để đánh giá mô hình cấu trúc. PLSpredict cung cấp cách tiếp cận dựa trên dữ liệu giữ lại để đánh giá dự báo đối với quan sát không dùng để ước lượng.
+
+## Đóng góp
+Thông điệp phương pháp là cần đánh giá khả năng khái quát, không chỉ mức độ giải thích dữ liệu đã dùng để xây dựng mô hình. Điều này thúc đẩy so sánh với các mô hình dự báo cơ sở đơn giản hơn.
+
+## Góc nhìn phản biện
+Kiểm định chéo chỉ thực sự hữu ích khi toàn bộ quy trình tránh rò rỉ thông tin. Lựa chọn mô hình, xử lý thiếu và chuẩn hóa cần tôn trọng ranh giới giữa tập huấn luyện và tập đánh giá. Biến mục tiêu và thiết kế kiểm định cần phù hợp bối cảnh.
+
+## Ứng dụng và hướng tiếp theo
+Khi kết hợp SEM–ANN, xác định trước biến mục tiêu, tập giữ lại hoặc các fold và mô hình cơ sở. Có thể so sánh độ hiệu chỉnh, phân phối sai số và hiệu năng ở quần thể hoặc thời kỳ khác. Lợi thế dự báo chưa chứng minh cơ chế nhân quả.
+
+## Phạm vi bình luận
+Bình luận dựa trên tóm tắt bài báo và tài liệu SmartPLS liên quan. Đây là góc nhìn đọc bước đầu, không phải thẩm định toàn văn hoàn chỉnh hay phản biện chính thức.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,"Shmueli, G., Sarstedt, M., Hair, J. F., Cheah, J.-H., Ting, H., Vaithilingam, S., & Ringle, C. M. (2019). Predictive model assessment in PLS-SEM: guidelines for using PLSpredict. European Journal of Marketing, 53(11), 2322–2347. DOI: 10.1108/EJM-02-2019-0189.",https://doi.org/10.1108/EJM-02-2019-0189,https://smartpls.com/documentation/algorithms-and-techniques/prediction-and-segmentation/predict/,,,,published
