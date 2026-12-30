@@ -48,7 +48,7 @@
   await Promise.all(Object.entries(modules).map(async ([key,[en,vn,file]])=>{
    try{const res=await fetch('data/'+file+'.csv',{signal:AbortSignal.timeout(10000)});if(!res.ok)throw Error(res.status);let rows=parseCSV(await res.text());
     rows=rows.filter(r=>!['draft','private','hidden','unpublished'].includes(String(r.status||'').toLowerCase()));
-    if(key==='publications')rows=rows.filter(r=>['approved','candidate'].includes(r.ReviewStatus));
+    if(key==='publications')rows=rows.filter(r=>r.ReviewStatus==='approved');
     records.push(...rows.map(r=>normalize(key,r)));
    }catch(e){failures.add(key);if(window.LAB_DATA&&key!=='publications')records.push(...(LAB_DATA[key]||[]).map(r=>({...r,module:key})))}
   }));

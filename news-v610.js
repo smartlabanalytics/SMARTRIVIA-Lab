@@ -129,6 +129,7 @@ function renderArticle(){
   const share=make('div','sl-news-share');share.append(copy,status);inner.append(share);body.append(inner);
   const fig=image(row,true);if(fig){const cap=make('figcaption','',field(row,'image_alt'));fig.append(cap);body.append(fig)}else body.classList.add('sl-news-article-no-image');
   out.append(body);
+  window.SLContentMedia?.render(out,"news",row.id,lang()==="vi");
 }
 function render(){if(isArchive){context.article?renderArticle():renderList()}else renderHome()}
 if(isArchive){
