@@ -17,7 +17,7 @@
       ['Research Methods','Phương pháp nghiên cứu','knowledge.html?section=methods'],
       ['Paper Insights','Góc bình luận khoa học','knowledge.html?section=papers']]],
     ['academy','Academy','Đào tạo',[
-      ['Overview','Tổng quan','index.html#academy'],['Short Courses & Mentorship','Khóa học và đồng hành','mentorship.html'],['Training Catalogue','Danh mục đào tạo','catalog.html?section=academy'],['PhD & DBA Inquiry','Tư vấn PhD & DBA','mentorship-inquiry.html'],['Coaching','Cố vấn cá nhân','catalog.html?section=coaching'],['Admissions 2027','Tuyển sinh 2027','admissions-2027.html'],['Certificate & Recommendation Requests','Yêu cầu chứng nhận và thư giới thiệu','student-services/index.html'],['Certificate Verification','Tra cứu chứng nhận','verify.html']]],
+      ['Overview','Tổng quan','index.html#academy'],['Digital Research Academy','Học viện phương pháp nghiên cứu','research-academy.html'],['Short Courses & Mentorship','Khóa học và đồng hành','mentorship.html'],['Training Catalogue','Danh mục đào tạo','catalog.html?section=academy'],['PhD & DBA Inquiry','Tư vấn PhD & DBA','mentorship-inquiry.html'],['Coaching','Cố vấn cá nhân','catalog.html?section=coaching'],['Admissions 2027','Tuyển sinh 2027','admissions-2027.html'],['Certificate & Recommendation Requests','Yêu cầu chứng nhận và thư giới thiệu','student-services/index.html'],['Certificate Verification','Tra cứu chứng nhận','verify.html']]],
     ['consulting','Consulting','Tư vấn',[
       ['Overview','Tổng quan','index.html#consulting'],['VIETRA Software','Phần mềm VIETRA','catalog.html?section=technology'],['Consulting Services','Dịch vụ tư vấn','consulting.html'],['Academic Services','Dịch vụ học thuật','catalog.html?section=services'],['Research Catalogue','Danh mục nghiên cứu','catalog.html']]],
     ['join','Join Us','Tham gia',[
@@ -57,7 +57,7 @@
           const sum=document.createElement('summary');sum.textContent=t(en,vi);d.append(sum);
           const panel=document.createElement('div');panel.className='sl-mega-panel';
           for(const [a,b,url] of links){const l=document.createElement('a');l.href=new URL(url,base);l.textContent=t(a,b);
-            if(l.pathname===location.pathname&&((url==='news.html')||(url==='knowledge.html' && new URLSearchParams(location.search).has('article'))||(l.search===location.search&&l.hash===location.hash))){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
+            if(l.pathname===location.pathname&&((url==='news.html'||url==='research-academy.html')||(url==='knowledge.html' && new URLSearchParams(location.search).has('article'))||(l.search===location.search&&l.hash===location.hash))){l.setAttribute('aria-current','page');sum.classList.add('sl-current')}
             panel.append(l);}
           d.append(panel);nav.append(d);
           d.addEventListener('toggle',()=>{if(d.open)nav.querySelectorAll('details[open]').forEach(x=>{if(x!==d)x.open=false})});
