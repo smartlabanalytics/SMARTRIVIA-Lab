@@ -182,3 +182,359 @@ Khi kết hợp SEM–ANN, xác định trước biến mục tiêu, tập giữ
 
 ## Phạm vi bình luận
 Bình luận dựa trên tóm tắt bài báo và tài liệu SmartPLS liên quan. Đây là góc nhìn đọc bước đầu, không phải thẩm định toàn văn hoàn chỉnh hay phản biện chính thức.",SMARTRIVIA Lab • editorial sample,SMARTRIVIA Lab • bài mẫu biên tập,"Shmueli, G., Sarstedt, M., Hair, J. F., Cheah, J.-H., Ting, H., Vaithilingam, S., & Ringle, C. M. (2019). Predictive model assessment in PLS-SEM: guidelines for using PLSpredict. European Journal of Marketing, 53(11), 2322–2347. DOI: 10.1108/EJM-02-2019-0189.",https://doi.org/10.1108/EJM-02-2019-0189,https://smartpls.com/documentation/algorithms-and-techniques/prediction-and-segmentation/predict/,,,,published
+pls-evidence-paper-01,papers,review,sem,intro,2026-12-30,From well-designed data to a PLS-SEM data article,Từ dữ liệu tốt đến bài báo dữ liệu PLS-SEM,A perspective on designing reusable PLS-SEM datasets.,"Một bài định hướng về cách thiết kế, mô tả và công bố dữ liệu có giá trị tái sử dụng.","## Accessible idea
+A spreadsheet is not automatically reusable research data. Others need the sampling frame, construct definitions, coding, provenance and missing-data rules.
+
+## Source contribution
+The perspective distinguishes standalone from supporting data articles and recommends a conceptualization phase, suitable data types and PLS-SEM quality criteria. Its abstract also introduces adjusted HTMT versions; it is not a new survey.
+
+## Apply and critique
+Build a data dictionary, diagram, cleaning log and ethics/de-identification plan. Do not infer sampling representativeness from strong measurement statistics. Verify the definitions of adjusted HTMT before applying them, not simply to pass a threshold.
+
+## Reading note
+Only bibliographic metadata and abstract were available in the supplied HTML. Codebook guidance is editorial synthesis; follow the DOI for the full text.
+
+Source: Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074","## 1. Ý tưởng đơn giản
+Một tệp Excel có hàng nghìn dòng không tự động trở thành dữ liệu khoa học. Người khác phải hiểu ai được khảo sát, mỗi cột đo gì, tại sao biến có mặt trong mô hình, cách xử lý thiếu và dữ liệu có phù hợp câu hỏi hay không.
+
+## 2. Bài gốc đóng góp gì?
+Ringle và cộng sự phân biệt data article độc lập (không gắn với bài nghiên cứu đã xuất bản) và data article hỗ trợ một nghiên cứu. Bài định hướng đề nghị biện minh giá trị của bộ dữ liệu ngay từ thiết kế khái niệm, loại dữ liệu cho PLS-SEM và tiêu chí chất lượng cần trình bày; đồng thời giới thiệu các biến thể điều chỉnh HTMT để mở rộng phạm vi kiểm tra giá trị phân biệt. Đây không phải khảo sát thực nghiệm mới.
+
+## 3. Cách áp dụng
+Viết codebook: tên biến, nghĩa, mã hóa, thang đo, nguồn câu hỏi và quy tắc missing. Đính kèm mô hình lý thuyết, nguồn thu thập, bảo mật, tiêu chí loại mẫu và phiên bản dữ liệu. Nếu mô hình đo lường không đạt, không che giấu: mô tả giới hạn tái sử dụng. Liên kết bài nghiên cứu liên quan bằng DOI.
+
+## 4. Cấp hàn lâm
+Chất lượng dữ liệu phụ thuộc mục tiêu suy luận, không chỉ chỉ số đo lường. Đọc định nghĩa và điều kiện áp dụng của biến thể HTMT trong bản toàn văn trước khi dùng; không thay phương pháp chỉ để đạt ngưỡng.
+
+## 5. Câu hỏi phản biện
+Một bộ dữ liệu có AVE cao nhưng toàn bộ mẫu đến từ một lớp học có thể đại diện cả Việt Nam không? Hãy nêu khác biệt giữa độ tin cậy thang đo và giá trị ngoại suy.
+
+## Đọc nguồn
+Tệp HTML gửi kèm chỉ chứa thông tin thư mục và abstract; không có toàn văn hữu dụng. Phân tích ở đây giới hạn theo abstract, phần codebook là hướng dẫn biên tập bổ sung. Mở DOI để đọc bài đầy đủ.
+
+Nguồn gốc: Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074",https://doi.org/10.1016/j.dib.2023.109074,,,,,published
+pls-evidence-paper-02,papers,review,sem,intermediate,2026-12-30,Sustainable purchase intentions: appraisals and emotion,"Giải thích ý định mua xanh: đánh giá sản phẩm, giá và cảm xúc",Two Malaysian Lazada studies illustrate direct paths and parallel mediation.,Hai nghiên cứu người dùng Lazada tại Malaysia; ví dụ về tác động trực tiếp và trung gian song song.,"## Intuition and design
+Product, price and coping appraisal can influence sustainable buying intent through affect and arousal. The paper reports two Malaysian Lazada studies; the second extends direct paths with two emotional mechanisms.
+
+## Evidence
+Table 4 reports PA → BA = .427, price appraisal → arousal = .482; coping → arousal = .023 (t=.309, rejected). Table 5 reports PA → BA → SPI = .312 (t=5.804).
+
+## Critical reading
+Trace each specific indirect path, not a serial chain. The narrative p-value for coping → arousal conflicts with its small t and table decision; some VAF-based decisions also conflict with significance markings. Consult bootstrapped confidence intervals instead of applying VAF mechanically. Read sections 3.2–3.3 and Tables 4–5. Cross-sectional intent is not actual buying behavior.
+
+Source: Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118","## 1. Hiểu bằng trải nghiệm mua hàng
+Một sản phẩm xanh có thể hấp dẫn vì chất lượng, giá hợp lý hoặc người mua cảm thấy dễ kiểm soát lựa chọn. Những nhận định này có thể tác động vào cảm xúc khi mua rồi mới hình thành ý định.
+
+## 2. Thiết kế và kết quả
+Ziliang Zhao và cộng sự thực hiện hai nghiên cứu trên người dùng Lazada tại Malaysia, vận dụng SOR và yếu tố appraisal. Nghiên cứu 1 xem tác động trực tiếp; nghiên cứu 2 mở rộng buying affectivity (cảm xúc) và buying arousal (kích thích). Bảng 4 báo hệ số PA → BA = 0,427; PrA → BAr = 0,482; CA → BAr = 0,023, t = 0,309 (không được ủng hộ). Bảng 5 có tác động gián tiếp PA → BA → SPI = 0,312, t = 5,804.
+
+## 3. Bài học kỹ thuật
+Vẽ hai nhánh X → M1 → Y và X → M2 → Y. Không nhầm hai tác động gián tiếp riêng với trung gian nối tiếp. Kiểm tra bootstrap CI cho từng tích hệ số; so sánh hai hiệu ứng bằng kiểm định chênh lệch, không chỉ nhìn độ lớn.
+
+## 4. Phản biện
+Đối chiếu Bảng 4–5 và phần mô tả: mô tả cạnh CA → BAr ghi p < 0,001 nhưng t = 0,309 và quyết định rejected. Bảng 5 cũng có trường hợp tác động gián tiếp có ký hiệu ý nghĩa nhưng bị bác dựa trên VAF. Không sao chép quyết định một cách máy móc; ưu tiên CI bootstrap, ghi nhận bất nhất và kiểm tra tác giả/phụ lục. Không dùng bài này làm chuẩn duy nhất.
+
+## Đọc sâu
+Mục 3.2–3.3, Hình 4–5, Bảng 4–5. Thử đề xuất mô hình tương tự cho hàng xanh tại Việt Nam nhưng không giả định cùng kết quả.
+
+Nguồn gốc: Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118",https://doi.org/10.1016/j.jretconser.2024.104118,,,,,published
+pls-evidence-paper-03,papers,review,sem,intro,2026-12-30,CCA: assessing reflective and formative measurement,CCA: kiểm tra thang đo phản xạ và cấu tạo,A methodological sequence for assessing measurement quality before structural interpretation.,Bài phương pháp giúp xác nhận chất lượng thang đo có hệ thống trước khi diễn giải quan hệ cấu trúc.,"## Core idea
+Satisfaction items can reflect an underlying concept; infrastructure, skills and governance can instead define a digital-capability composite.
+
+## Contribution
+Hair, Howard and Nitzl describe CCA as sequential confirmation of reflective and formative measurement in PLS-SEM. Tables 2–3 separate assessment criteria; Table 4 turns to structural assessment.
+
+## Use and limits
+For reflective scales inspect loadings, consistency, AVE and HTMT. For formative composites examine content validity, redundancy where justified, VIF and outer weights/loadings. Do not trim items solely for statistics. CCA in this article is not synonymous with common-factor CFA or every other use of the term CCA. Choose measurement direction and estimand from theory.
+
+Source: Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069","## 1. Ví dụ dễ hiểu
+Sự hài lòng có thể biểu hiện qua ba câu hỏi hài lòng, đáp ứng kỳ vọng và trải nghiệm tích cực. Ngược lại năng lực số có thể được cấu tạo bởi hạ tầng, kỹ năng và quản trị; bỏ một thành phần có thể làm đổi khái niệm.
+
+## 2. Đóng góp
+Hair, Howard và Nitzl trình bày confirmatory composite analysis (CCA) như chuỗi bước xác nhận mô hình đo lường trong PLS-SEM, áp dụng cho công cụ mới và thang đo được điều chỉnh. Bảng 2 hướng dẫn phản xạ; Bảng 3 hướng dẫn cấu tạo; Bảng 4 chuyển sang cấu trúc.
+
+## 3. Thực hành
+Phản xạ: xem loading, độ nhất quán, AVE, HTMT; không xóa câu hỏi chỉ vì một con số. Cấu tạo: lập luận nội dung, kiểm tra hội tụ qua redundancy analysis khi có tiêu chuẩn phù hợp, VIF, độ lớn/ý nghĩa trọng số ngoài và đóng góp tuyệt đối của chỉ báo.
+
+## 4. Phản biện hàn lâm
+CCA theo bài này là quy trình đánh giá trong PLS-SEM, không phải đồng nghĩa với CFA dùng mô hình nhân tố chung, và không đồng nhất với mọi cách dùng tên CCA trong tài liệu khác. Chọn estimand và mô hình đo lường theo lý thuyết. Chỉ số đẹp không cứu được nội dung sai.
+
+## Đọc nguồn
+Bảng 1 so sánh phương pháp; Bảng 2–4 là checklist. Bài tập: phân loại 6 chỉ báo năng lực doanh nghiệp và lý giải chiều mũi tên.
+
+Nguồn gốc: Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069",https://doi.org/10.1016/j.jbusres.2019.11.069,,,,,published
+pls-evidence-paper-04,papers,review,sem,intro,2026-12-30,Vietnamese SMEs and cross-border e-commerce adoption,Doanh nghiệp Việt Nam và chấp nhận thương mại điện tử xuyên biên giới,A 400-respondent TOE–TPB application in Vietnam.,400 người trả lời; kết hợp TOE và TPB cho một mô hình có nhiều tiền tố.,"## Problem and design
+Vietnamese SMEs may differ in perceived benefits, costs, organizational readiness and external pressures. The paper integrates TOE and TPB and uses SmartPLS 4.0 on 400 responses.
+
+## Evidence
+Attitude, subjective norms and perceived behavioral control relate to adoption intention. Benefits, compatibility and security relate positively to attitude; complexity and cost relate negatively to attitude/control. External support and competitive/customer pressure relate to norms; readiness, innovation and knowledge relate to perceived control.
+
+## Critique
+Distinguish the respondent from the firm and intention from actual adoption. Non-probability sampling limits generalization. Read the official version because the supplied PDF includes a publisher update note. Use the theory to justify each arrow, not to infer causality.
+
+Source: Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257","## 1. Câu chuyện
+Một SME muốn bán hàng ra nước ngoài phải cân nhắc lợi ích, chi phí, khả năng tổ chức và áp lực cạnh tranh. Cùng có công nghệ không có nghĩa mọi doanh nghiệp đều muốn áp dụng.
+
+## 2. Bài gốc
+Nguyen và cộng sự khảo sát 400 người trả lời từ SMEs Việt Nam, dùng SmartPLS 4.0. Kết hợp TOE (công nghệ, tổ chức, môi trường) với TPB (thái độ, chuẩn chủ quan, kiểm soát hành vi cảm nhận). Cả ba yếu tố TPB là tiền tố của ý định áp dụng CBEC. Lợi ích, tương thích và bảo mật liên hệ dương với thái độ; phức tạp và chi phí liên hệ âm với thái độ và kiểm soát cảm nhận. Áp lực khách hàng/cạnh tranh và hỗ trợ chính phủ liên quan chuẩn chủ quan; sẵn sàng, đổi mới và kiến thức liên quan kiểm soát cảm nhận.
+
+## 3. Học cách xây mô hình
+Đặt mỗi giả thuyết trên một mũi tên giải thích được. Xác định người trả lời và đơn vị phân tích: ý định cá nhân đại diện doanh nghiệp không nhất thiết bằng quyết định doanh nghiệp. Các biến cấp môi trường có thể cần phân tích đa cấp nếu dữ liệu lồng nhau.
+
+## 4. Phản biện
+Đọc mẫu, cách đo và bảng hệ số thay vì lấy lý thuyết TOE/TPB làm bằng chứng nhân quả. Mẫu phi xác suất giới hạn ngoại suy. Bản PDF có ghi chú cập nhật của nhà xuất bản ở cuối bài; kiểm tra phiên bản chính thức trước khi trích.
+
+## Đọc sâu
+Mô hình nghiên cứu, phương pháp thu mẫu, Bảng 1 và phần kết quả giả thuyết. Bài tập xây 4 giả thuyết mới cho logistics Việt Nam, không sao chép toàn bộ mô hình.
+
+Nguồn gốc: Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257",https://doi.org/10.1016/j.joitmc.2024.100257,,,,,published
+pls-evidence-paper-05,papers,review,sem,advanced,2026-12-30,Gen Z: moderated serial mediation,Gen Z: trung gian nối tiếp có điều tiết,Vietnamese Gen Z survey and interpretation of conditional indirect effects.,280 người thuộc Gen Z Việt Nam; đọc tác động gián tiếp có điều kiện từ Bảng 6.,"## Intuition
+Peer communication can shape perceived brand quality, preference and online intention. Subjective norms may change the early paths.
+
+## Evidence
+The survey covers 280 Vietnamese Gen Z consumers. Section 4.2.3 reports interaction coefficients .12 (t=2.33) for quality and .13 (t=2.43) for preference. Table 6 reports conditional serial indirect effects .02 [.01,.04], .03 [.01,.05], and .04 [.01,.07] at low, mean and high norms. The preference-only indirect CI at low norms crosses zero.
+
+## Advanced interpretation
+Estimate conditional specific indirect effects and bootstrap the contrast/index; comparing significance labels across levels is not a difference test. Probe values are not observed-group categories. Campaign timing and self-reported cross-sectional intentions limit causal and population claims.
+
+Source: Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100","## 1. Hiểu trực giác
+Bạn bè trao đổi về sản phẩm (SMPC) có thể làm người trẻ tin chất lượng thương hiệu (PBQ), thích thương hiệu hơn (BP), rồi muốn mua online (OSI). Chuẩn chủ quan (SN) có thể làm các bước đầu mạnh hơn.
+
+## 2. Phương pháp
+Le và Ngoc phân tích 280 người Gen Z Việt Nam, SmartPLS 4.0.8.5, SOR; kiểm tra đường trực tiếp, trung gian riêng, nối tiếp và tương tác SN×SMPC.
+
+## 3. Kết quả đọc từ nguồn
+Mục 4.2.3: tương tác lên PBQ β = 0,12 (t = 2,33), lên BP β = 0,13 (t = 2,43), đều p < 0,05. Bảng 6: gián tiếp nối tiếp qua PBQ và BP tại SN thấp = 0,02, CI 95% [0,01; 0,04]; trung bình = 0,03 [0,01; 0,05]; cao = 0,04 [0,01; 0,07]. Nhánh riêng qua BP ở SN thấp có CI [−0,03; 0,10], chứa 0.
+
+## 4. Diễn giải đúng
+Tại từng mức SN, tích hệ số khác nhau. Không kết luận chênh lệch giữa mức cao và thấp chỉ vì một CI chứa 0 và CI kia không; cần bootstrap chỉ số moderated mediation hoặc contrast tương ứng. SN thấp/cao là giá trị thăm dò đại diện, không phải nhóm thực tế.
+
+## 5. Phản biện
+Đợt khảo sát trong mùa khuyến mãi và mẫu tự báo cáo giới hạn ngoại suy. Thiết kế khảo sát không bảo đảm thứ tự nguyên nhân. Đọc Bảng 3–6, vẽ lại mô hình với ký hiệu a1, a2, d, b1, b2, c′ và tương tác.
+
+Nguồn gốc: Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100",https://doi.org/10.1016/j.chb.2023.108100,,,,,published
+pls-evidence-paper-06,papers,review,sem,intro,2026-12-30,South African retail data: direct and indirect paths,Dữ liệu bán lẻ Nam Phi: đọc trực tiếp và gián tiếp,A 281-consumer data article with an original repository.,"Bộ dữ liệu 281 người, có kho dữ liệu gốc để học tái lập kết quả.","## Question and evidence
+Does product quality directly raise intention, or act through perceived value? The data article studies 281 consumers in a South African township using a five-point scale and SmartPLS 3. Table 7 reports quality → value .475, value → intention .529, direct quality → intention .097 (p=.276). Table 8 reports the indirect effect .252 (t=4.670, p<.001), close to the rounded product .251.
+
+## Reproduce and critique
+Follow the Mendeley repository, verify license and codebook, fit the measurement and structural models, compare bootstrapped indirect estimates to Tables 7–8. Table 7 labels convenience → value supported despite p=.054 and a .05 footnote: verify the testing convention. Do not generalize to all resource-constrained consumers or infer causation.
+
+Source: Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094","## 1. Câu hỏi
+Chất lượng sản phẩm có làm người mua muốn mua ngay hay phải qua cảm nhận giá trị? Với người tiêu dùng hạn chế nguồn lực, giá và niềm tin cũng đáng quan tâm.
+
+## 2. Dữ liệu và kết quả
+Zulu và Nkuna dùng bảng hỏi tự điền, 281 người ở một township Nam Phi, Likert 5 và SmartPLS 3. Bảng 7: chất lượng → giá trị β = 0,475; giá trị → ý định β = 0,529; chất lượng → ý định trực tiếp β = 0,097, p = 0,276. Bảng 8: tác động gián tiếp chất lượng → giá trị → ý định β = 0,252, t = 4,670, p < 0,001. Tích 0,475×0,529 ≈ 0,251 phù hợp sai số làm tròn. Niềm tin → ý định β = 0,282.
+
+## 3. Thực hành
+Tải dữ liệu từ kho Mendeley được bài gốc ghi (xem liên kết). Đọc giấy phép, codebook và cấu trúc biến; không đăng lại nguyên tệp lên website. Dựng mô hình, kiểm tra đo lường, bootstrap gián tiếp và so sánh với Bảng 7–8.
+
+## 4. Phản biện
+Bảng 7 ghi convenience → value p = 0,054 nhưng đánh dấu supported dù chú thích p < 0,05: cần kiểm tra kiểm định một/hai phía và tiêu chí định trước. Không suy diễn toàn bộ nhóm thu nhập thấp hoặc nhân quả. 
+
+## Đọc sâu
+Đọc Specifications Table, Bảng 2 (thang đo), 7 (đường dẫn), 8 (trung gian). Đây là bài tốt để tập đối chiếu kết quả với dữ liệu thật.
+
+Nguồn gốc: Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094",https://doi.org/10.1016/j.dib.2022.108094,https://data.mendeley.com/datasets/5z37z85jck/1,,,,published
+pls-evidence-paper-07,papers,review,sem,advanced,2026-12-30,Combining PLS-SEM and neural networks,PLS-SEM kết hợp mạng nơ-ron: SEM–ANN,"A higher-order advertising construct, mediation and ANN prediction with 483 responses.","483 người trả lời; mô hình bậc cao, trung gian và dự báo bằng ANN.","## Design
+SEM addresses theory-based associations; ANN addresses prediction. Sharma et al. use 483 responses, a higher-order SMS perception construct and indirect paths through advertising value and attitude, followed by a feed-forward network.
+
+## Evidence
+Section 4.12/Table 8: 10-fold CV, mean training RMSE .440 and testing RMSE .403. Smaller error is desirable on the same scale; this alone is not proof of superiority.
+
+## Reproduce responsibly
+Fit preprocessing, score estimation and selection inside training folds; tune in inner folds and assess on held-out cases. Compare simple benchmarks on identical splits. ANN importance is not a structural coefficient or causal effect. Audit the score-construction and splitting pipeline for leakage.
+
+Source: Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919","## 1. Hai câu hỏi khác nhau
+SEM hỏi biến nào liên hệ với ý định mua theo lý thuyết. ANN hỏi có thể dự báo ý định tốt đến đâu khi cho mô hình dữ liệu mới; mạng nơ-ron có thể biểu diễn phi tuyến nhưng khó giải thích hơn.
+
+## 2. Nghiên cứu
+Sharma và cộng sự phân tích 483 người trả lời, xây nhận thức quảng cáo SMS như cấu trúc bậc cao; giá trị quảng cáo và thái độ truyền dẫn mối liên hệ đến ý định mua. Dùng PLS-SEM rồi ANN feed-forward trong SPSS 26.
+
+## 3. Kết quả
+Mục 4.12 và Bảng 8: 10-fold cross-validation, RMSE trung bình train = 0,440; test = 0,403. RMSE thấp hơn nghĩa là sai số thấp hơn trên thang đo tương ứng. Test thấp hơn train không tự động chứng minh mô hình vượt trội hay không overfit.
+
+## 4. Thiết kế nâng cao
+Split trước xử lý: trong từng fold, fit chuẩn hóa, chọn biến và ước lượng biểu diễn chỉ trên train, khóa pipeline rồi dự đoán validation/test. Tuning bằng inner CV, đánh giá final holdout. So sánh với hồi quy/mean baseline bằng cùng thang và split. Nếu đưa điểm latent toàn mẫu vào CV, nguy cơ rò rỉ.
+
+## 5. Phản biện
+Thứ hạng importance của ANN không phải β hay kiểm định giả thuyết. Đọc cách tạo điểm cấu trúc bậc cao và cách split; không tuyên bố nhân quả hay dự báo ngoài mẫu độc lập nếu chưa kiểm tra.
+
+Nguồn gốc: Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919",https://doi.org/10.1016/j.chb.2021.106919,,,,,published
+pls-evidence-paper-08,papers,review,sem,intermediate,2026-12-30,Emotional advertising and decision styles,Quảng cáo cảm xúc và phong cách ra quyết định,A 525-respondent Indian study of emotional-advertising mediation.,525 người trả lời Ấn Độ; trung gian và đối chiếu sản phẩm thiên về công năng/hedonic.,"## Question and source design
+Decision styles may shape advertising response and attitude, which then relate to buying intention. Garg et al. surveyed 525 Indian respondents, using ten popular YouTube advertisements as stimuli and PLS-SEM.
+
+## Evidence and application
+The authors report mediation through response and the resulting attitude, and discuss utilitarian versus hedonic products. Distinguish a stable decision style, proximal ad response, attitude and intention; trace each indirect path.
+
+## Critique
+Similar significance labels do not establish equality across product types. Check measurement invariance, a direct contrast, and a prespecified equivalence margin if claiming equivalence. Consider ad-selection bias and brand familiarity. Read the methodology and mediation section.
+
+Source: Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001","## 1. Hiểu trực giác
+Hai người khác nhau về phong cách mua sắm: một người ưu tiên chất lượng, người kia thích trải nghiệm. Cùng một quảng cáo cảm xúc có thể tạo phản ứng và thái độ, qua đó tác động đến ý định.
+
+## 2. Thiết kế và kết quả
+Garg và cộng sự khảo sát 525 người ở Ấn Độ, sử dụng 10 quảng cáo YouTube phổ biến làm kích thích, kiểm tra bằng PLS-SEM. Bài kết luận phong cách ra quyết định liên hệ ý định mua; phản ứng đối với quảng cáo cảm xúc và thái độ hình thành là cơ chế trung gian. Bài cũng mô tả đáp ứng tương tự ở sản phẩm utilitarian và hedonic.
+
+## 3. Cách đọc mô hình
+Phân biệt đặc điểm tương đối ổn định (consumer style inventory), phản ứng ngắn hạn đối với quảng cáo, thái độ và ý định. Kiểm tra tác động riêng qua từng trung gian hoặc nối tiếp đúng mô hình; đọc ước lượng và CI cùng lý thuyết.
+
+## 4. Câu hỏi phản biện
+Không thể kết luận hai loại sản phẩm bằng nhau từ việc cả hai có p nhỏ hoặc không có chênh lệch có ý nghĩa. Cần kiểm tra bất biến đo lường, ước lượng chênh lệch và nếu muốn kết luận tương đương cần tiêu chí equivalence định trước. Kiểm tra cách lựa chọn quảng cáo, mức độ quen thuộc thương hiệu và phân nhóm.
+
+## Đọc nguồn
+Mục phương pháp, phần mediation (bootstrap), kết luận: vẽ sơ đồ riêng trước khi đọc giả thuyết.
+
+Nguồn gốc: Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001",https://doi.org/10.1016/j.ject.2023.10.001,,,,,published
+pls-evidence-paper-09,papers,review,sem,advanced,2026-12-30,Nonlinear effects in sustainable purchase intentions,Phi tuyến: quan tâm môi trường và ý định mua xanh,"Three-country two-wave survey of 660 cases, plus macro-panel evidence.",660 người ở ba quốc gia và nghiên cứu thứ hai với panel cấp quốc gia; kiểm tra chữ U ngược.,"## Intuition
+A moderate amount of environmental concern may motivate sustainable buying, while excessive concern can coincide with fatigue.
+
+## Source
+A two-wave survey includes 660 usable cases (China 235, Pakistan 215, Japan 210); a separate macro analysis uses country-panel HDFE across 160 countries. The authors integrate TPB, nudge and VBN mechanisms.
+
+## Evidence
+Section 4.1/Table 3 reports an inverted-U effect (quadratic coefficient −.154, t=8.354) and moderation involving cultural values and price sensitivity.
+
+## Advanced critique
+For Y=b0+b1X+b2X², check the turning point and its uncertainty, observed support and slopes at both ends, not merely b2<0. Avoid ecological inference: macro and individual associations have different estimands. Time lag and fixed effects do not alone identify causality.
+
+Source: Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299","## 1. Bắt đầu bằng đồ thị
+Quan tâm môi trường ít có thể không thúc đẩy mua xanh; quan tâm vừa phải tăng động lực; quan tâm quá mức có thể đi cùng mệt mỏi hoặc bất lực. Một đường thẳng không diễn tả được mẫu hình đó.
+
+## 2. Nghiên cứu
+Zhao, Khaliq và Chu kết hợp khảo sát hai đợt với 660 mẫu hợp lệ ở Trung Quốc (235), Pakistan (215), Nhật Bản (210), và dữ liệu cấp vĩ mô từ 160 quốc gia với HDFE. Tích hợp TPB, Nudge Theory và VBN; green trust, perceived consumer effectiveness là cơ chế trung gian; văn hóa và nhạy cảm giá là các điều kiện biên.
+
+## 3. Kết quả
+Mục 4.1, Bảng 3 báo quan hệ chữ U ngược của environmental concern với SPI, hệ số thành phần phi tuyến β = −0,154, t = 8,354. Bài cũng báo hiệu ứng digital nudges phụ thuộc giá trị văn hóa, hiệu ứng kiểm soát hành vi suy yếu khi nhạy cảm giá tăng.
+
+## 4. Kiểm chứng hàn lâm
+Với Y=b0+b1X+b2X², b2 âm chưa đủ. Tính điểm ngoặt −b1/(2b2), kiểm tra nó trong miền dữ liệu, CI và dấu độ dốc tại hai đầu, vẽ đường với khoảng bất định. Dữ liệu giả định sẽ minh họa công thức trong Academy.
+
+## 5. Phản biện
+Quan hệ cá nhân không đồng nhất với quan hệ cấp quốc gia. Hai đợt giảm một số vấn đề thời điểm nhưng không tự động xác lập nhân quả; HDFE kiểm soát hiệu ứng cố định nhưng vẫn có nhiễu thay đổi theo thời gian. Đọc Bảng 1–3 và chiến lược HDFE riêng, không trộn estimands.
+
+Nguồn gốc: Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299",https://doi.org/10.1016/j.jenvman.2026.130299,,,,,published
+pls-evidence-paper-10,papers,review,sem,advanced,2026-12-30,Measurement invariance across groups and time,Bất biến đo lường: so sánh nhóm và theo thời gian,A methodological extension for reflective measurement invariance in PLS-SEM.,Phương pháp mở rộng kiểm định bất biến cho mô hình phản xạ.,"## Intuition
+Identical observed ratings need not mean identical latent satisfaction if groups use measures differently.
+
+## Contribution
+Liengaard proposes tests for reflective measurement parameters in PLS-SEM, distinct from traditional MICOM, enabling latent-mean comparisons, longitudinal and simultaneous multigroup testing. Simulation and an empirical illustration explore the approach, including large-sample rejections.
+
+## Apply
+Specify the estimand and invariance requirement before comparing paths or means. Do not equate composite invariance with common-factor loading/intercept invariance. Investigate practical magnitude and theory when invariance fails; retain repeated-observation dependence in resampling. Confirm software implementation from the methodology before practice.
+
+Source: Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581","## 1. Ví dụ đời thường
+Hai nhóm đánh giá hài lòng 5/7, nhưng một nhóm sống trong môi trường luôn chấm điểm cao còn nhóm kia nghiêm khắc. So sánh trực tiếp điểm có thể gây sai.
+
+## 2. Bài gốc
+Liengaard đề xuất phương pháp kiểm định bất biến trực tiếp theo mô hình đo phản xạ trong PLS-SEM, khác MICOM dựa trên composite. Bài hướng tới kiểm định so sánh latent means, bất biến theo thời gian và đồng thời nhiều nhóm; có mô phỏng và ví dụ thực nghiệm. Tác giả cũng thảo luận xử lý bác bỏ bất biến khi cỡ mẫu lớn.
+
+## 3. Phân biệt hai câu hỏi
+MICOM thường xem cấu hình mô hình, compositional invariance và equality of composite means/variances; các kiểm định của bài này hướng vào tham số đo lường phản xạ. Đừng suy ra bất biến của hệ số tải/intercept nhân tố chỉ từ composite invariance; bất biến để so đường dẫn khác mục tiêu so trung bình tiềm ẩn.
+
+## 4. Cách áp dụng
+Xác định trước mục tiêu so sánh và mô hình. Dùng cùng nội dung câu hỏi và mã hóa; kiểm tra mức bất biến cần thiết; nếu bị bác, đánh giá độ lớn sai lệch và căn cứ lý thuyết thay vì loại chỉ báo cho tới khi đạt. Với dữ liệu lặp, giữ cấu trúc phụ thuộc trong resampling.
+
+## 5. Phản biện
+Không coi phương pháp đề xuất là lựa chọn mặc định cho mọi loại cấu trúc. Đọc kỹ phần methodology, simulation scenarios và empirical illustration; xác minh phần mềm có triển khai đúng thuật toán trước khi sử dụng.
+
+Nguồn gốc: Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581",https://doi.org/10.1016/j.jbusres.2024.114581,,,,,published
+pls-evidence-paper-11,papers,review,sem,advanced,2026-12-30,MGA with three or more groups: omnibus to post hoc,MGA từ ba nhóm: kiểm định tổng thể đến hậu kiểm,"Guidelines for invariance, global tests, pairwise contrasts and family-wise error.","Hướng dẫn kiểm tra bất biến, omnibus test, pairwise và kiểm soát sai số họ kiểm định.","## Problem
+Three groups produce three pairwise contrasts; multiple testing inflates false positives.
+
+## Contribution
+The article reviews PLS-MGA for more than two groups and recommends invariance assessment, omnibus or nonparametric distance-based overall tests, then pairwise contrasts with family-wise error adjustment. An Erasmus-student example shows that some unadjusted differences cease to be significant after Sidák/Bonferroni correction.
+
+## Practice
+m=k(k−1)/2; for three pairs, Bonferroni .05/3=.0167 for that defined family. Prespecify families across paths; Holm is an alternative. OTG and NDT need not test identical null hypotheses. Do not dichotomize continuous predictors merely for MGA. Read Fig. 2 and the empirical comparison tables.
+
+Source: Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539","## 1. Bài toán
+Muốn so tác động của chất lượng dịch vụ lên hài lòng tại ba nước A, B, C. Có ba cặp A–B, A–C, B–C. Nhiều kiểm định làm tăng nguy cơ một kết quả dương tính giả.
+
+## 2. Đóng góp
+Cheah, Amaro và Roldán tổng quan việc dùng MGA trên hai nhóm, đề xuất quy trình kiểm tra bất biến, omnibus test of group differences (OTG) hoặc kiểm định khoảng cách phi tham số (NDT), sau đó so sánh từng cặp và hiệu chỉnh family-wise error. Minh họa nghiên cứu sinh viên Erasmus.
+
+## 3. Kết quả minh họa
+Bài chỉ ra một số khác biệt cặp có thể có p nhỏ theo ngưỡng chưa hiệu chỉnh nhưng không còn ý nghĩa khi dùng Sidák hoặc Bonferroni. Hình 2 trình bày quy trình; phần kết quả/Bảng 6–8 minh họa các kiểm định và diễn giải.
+
+## 4. Công thức thực hành
+Với k nhóm, số cặp m=k(k−1)/2; k=3 → m=3, Bonferroni α*=0,05/3≈0,0167 cho một họ 3 cặp. Nếu có nhiều đường dẫn, xác định họ kiểm định theo câu hỏi từ trước; Holm có thể kiểm soát FWER với công suất tốt hơn trong nhiều tình huống.
+
+## 5. Lưu ý
+NDT/OTG không nhất thiết kiểm định cùng đối tượng; đọc giả thuyết không của từng test. Không phân đôi biến liên tục chỉ để chạy MGA. Cỡ mẫu đủ cho từng nhóm, không chỉ tổng mẫu; kiểm tra bất biến trước diễn giải khác biệt.
+
+Nguồn gốc: Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539",https://doi.org/10.1016/j.jbusres.2022.113539,,,,,published
+pls-evidence-paper-12,papers,review,sem,intro,2026-12-30,PLS-SEM from first model to reporting: education example,PLS-SEM từ nhập môn đến báo cáo: ví dụ giáo dục,An applied SEMinR tutorial with 213 cases and out-of-sample assessment.,Hướng dẫn SEMinR với 213 quan sát; phân biệt giải thích và dự báo ngoài mẫu.,"## Design
+The tutorial introduces PLS-SEM in language and education, with R/SEMinR code, reflective/formative measurement, bootstrapping and prediction. The example uses 213 cases and an achievement composite based on GPA and teacher evaluation.
+
+## Evidence
+Table 1 reports PLS out-of-sample RMSE .540/.989 for ach1/ach2, versus LM .589/1.077. These are benchmark-specific results, not universal superiority.
+
+## Learn
+Fit the Academy synthetic example first, then use the article's supplied data and instructions under applicable terms. Choose PLS or CB-SEM from estimand, theory and objective, not small sample alone. Record software version and settings. Read the applied example, Fig. 3 and Table 1.
+
+Source: Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","## 1. Học theo ví dụ
+Hứng thú học ngoại ngữ, động lực và nỗ lực không đo được bằng một con số trực tiếp. SEM liên kết các khái niệm với chỉ báo và kết quả học tập.
+
+## 2. Bài gốc
+Hair và Alamer hướng dẫn PLS-SEM bằng gói SEMinR trong R; trình bày điều kiện chọn phương pháp, mô hình phản xạ/cấu tạo, bootstrap và dự báo. Ví dụ 213 trường hợp, biến thành tích học tập dạng cấu tạo từ GPA và đánh giá ngôn ngữ của giảng viên. Tác giả cung cấp dữ liệu/phụ lục để học tái lập.
+
+## 3. Đọc kết quả
+Bảng 1: RMSE ngoài mẫu của hai chỉ báo ach1/ach2 lần lượt 0,540/0,989 với PLS, so mô hình LM 0,589/1,077. Đây là minh họa hai chỉ báo có lỗi dự báo thấp hơn benchmark cụ thể, không phải chứng minh PLS ưu việt phổ quát.
+
+## 4. Học thuật
+PLS-SEM có lợi thế trong một số mục tiêu dự báo và cấu tạo, nhưng không chọn vì “mẫu nhỏ” hay tránh giả định một cách tự động. Xác định estimand, mô hình, power, phân phối và chất lượng dữ liệu; cân nhắc CB-SEM khi lý thuyết nhân tố chung và fit là trọng tâm.
+
+## 5. Thực hành
+Dùng dữ liệu mô phỏng Academy lần đầu; sau đó làm theo ví dụ R và dữ liệu gốc khi giấy phép cho phép. Đọc phần applied example, Fig. 3, Table 1; ghi phiên bản phần mềm và các thiết lập.
+
+Nguồn gốc: Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027",https://doi.org/10.1016/j.rmal.2022.100027,,,,,published
+pls-evidence-paper-13,papers,review,sem,advanced,2026-12-30,SEM–fsQCA: distinguishing coefficients and configurations,SEM–fsQCA: kiểm tra khác biệt giữa hệ số và cấu hình,311 Bangladeshi customers; a critical abstract-to-table audit.,"311 khách hàng Bangladesh; tình huống thực tế để đối chiếu abstract với Bảng 5, 9–11.","## Two questions
+PLS-SEM tests an interaction; fsQCA assesses configurations that are necessary or sufficient for high/low intention.
+
+## Evidence audit
+The survey has 311 respondents. The abstract claims moderation, but Table 5 H5b reports β=.049, t=.021, p=.983, not supported. The direct system-quality path cannot establish moderation. Table 9 necessity consistencies for hedonic motivation .807 and enjoyment .642 fall below the article's stated .90 criterion. Tables 10–11 give high-outcome solution consistency/coverage .796/.785 (six configurations) and low .768/.765 (four).
+
+## Critique and method
+Necessity uses sum min(X,Y)/sum Y; sufficiency divides by sum X. Justify calibration, truth-table thresholds and robustness. Coverage is not R². This article is a valuable critical-reading exercise, not an unqualified methodological template.
+
+Source: Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381","## 1. Câu hỏi
+Hệ thống tốt có giúp hài lòng chuyển thành ý định mua mạnh hơn không? PLS-SEM kiểm tra tương tác; fsQCA hỏi tổ hợp điều kiện nào đủ cho kết quả cao/thấp.
+
+## 2. Kết quả thật và bất nhất
+Akter và cộng sự khảo sát 311 khách hàng online Bangladesh. Abstract nêu system quality có vai trò điều tiết; nhưng Bảng 5 H5b báo System quality×Satisfaction → Purchase intention β = 0,049, t = 0,021, p = 0,983, Not Supported. H5a đường trực tiếp được báo supported, không phải bằng chứng điều tiết. Bảng 9 consistency điều kiện cần của hedonic motivation = 0,807 và perceived enjoyment = 0,642; không đạt quy tắc 0,90 do chính bài nêu dù abstract gọi là necessary. Bảng 10–11: sáu cấu hình cho ý định cao (solution consistency 0,796, coverage 0,785), bốn cho thấp (0,768; 0,765).
+
+## 3. Học thuật
+Điều kiện cần: Y là tập con X, consistency = Σmin(X,Y)/ΣY. Đủ: X là tập con Y, consistency = Σmin(X,Y)/ΣX. Calibration dựa vào lý thuyết/neo thực chất; chọn ngưỡng frequency, consistency, PRI và kiểm tra độ nhạy. Không diễn giải coverage là R².
+
+## 4. Quan điểm biên tập
+Đây là bài rất hữu ích để học phản biện kết quả, không phải mẫu chuẩn để chép. Không kết luận có moderation hoặc necessity khi bảng không ủng hộ. Liên hệ tác giả/phiên bản chính thức nếu cần xác nhận.
+
+## Đọc sâu
+Bảng 4–5 (SEM), Bảng 8–11 (fsQCA), calibration và mô tả giải pháp.
+
+Nguồn gốc: Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381",https://doi.org/10.1016/j.joitmc.2024.100381,,,,,published
+pls-evidence-paper-14,papers,review,sem,intermediate,2026-12-30,Systematic review of PLS-SEM in privacy and disclosure,Tổng quan hệ thống: PLS-SEM trong riêng tư và tiết lộ thông tin,A 21-paper PRISMA 2020 review of reporting practices.,"21 bài từ 2006–2022, dùng PRISMA 2020; học audit báo cáo phương pháp.","## Design
+The review includes 21 privacy/disclosure papers from 2006–2022, using PRISMA 2020. Sample sizes range 155–823, mean 399. Table 6 reports 7/21 (33%) citing small samples; the article reports only four using HTMT.
+
+## Apply
+Create an extraction matrix: design, sample, rationale, reflective/formative assessment, bootstrap, coefficient/CI, R², f², prediction, limitation. Mark unreported items NR, not zero.
+
+## Limits
+The narrow domain and 21 studies do not represent all PLS-SEM use. Frequency of a practice is not evidence of its appropriateness. PRISMA improves reporting transparency but does not replace quality assessment. Read Tables 5–9 and the PRISMA checklist.
+
+Source: Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291","## 1. Tại sao cần tổng quan?
+Một bài có thể báo thang đo tốt nhưng thiếu dự báo, bài khác có R² nhưng không kiểm tra giá trị phân biệt. Tổng quan hệ thống cho thấy trường nghiên cứu đang làm gì và bỏ sót gì.
+
+## 2. Bài gốc
+Kante và Michel tổng hợp 21 bài (2006–2022) nghiên cứu riêng tư và tiết lộ trên mạng xã hội từ các cơ sở dữ liệu học thuật; dùng PRISMA 2020. Kiểm tra dữ liệu, lý do chọn PLS, mô hình đo, cấu trúc và chuẩn báo cáo. Mẫu các nghiên cứu từ 155 tới 823; trung bình 399. Bảng 6 cho thấy 7/21 bài (33%) viện dẫn mẫu nhỏ; bài báo ghi chỉ 4 dùng HTMT.
+
+## 3. Thực hành audit
+Tạo ma trận mỗi bài một hàng: thiết kế, sampling, lý do SEM, thang đo, loading/CR/AVE/HTMT hoặc formative VIF/weights, bootstrap, β-CI, R², f², prediction, hạn chế. Ghi NR (không báo) thay vì gán 0 hay suy đoán.
+
+## 4. Phản biện
+21 bài và phạm vi mạng xã hội không đại diện toàn bộ khoa học. Không biến tần suất sử dụng thành khuyến nghị phương pháp; tiêu chí thay đổi theo thời kỳ. PRISMA giúp minh bạch quy trình chứ không thay thế đánh giá chất lượng/risk of bias.
+
+## Đọc sâu
+Bảng 5–9 và checklist PRISMA. Viết kế hoạch review cho PLS-SEM trong thương mại điện tử Việt Nam, định trước tiêu chí chọn, loại, trích xuất và xử lý trùng lặp.
+
+Nguồn gốc: Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291",SMARTRIVIA Lab – research learning notes,SMARTRIVIA Lab – học liệu nghiên cứu,"Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291",https://doi.org/10.1016/j.chbr.2023.100291,,,,,published

@@ -1,1 +1,535 @@
 ﻿id,path_id,position,minutes,title_en,title_vi,summary_en,summary_vi,body_en,body_vi,exercise_en,exercise_vi,rubric_en,rubric_vi,resource_kind,resource_url,dataset_key,source_title,source_url,status
+research-foundations-1,research-foundations,1,30,From problem to question,Từ vấn đề đến câu hỏi,Define a researchable question before choosing a method.,Xác định câu hỏi khả thi trước khi chọn phương pháp.,"## Define the decision
+Separate description, explanation and prediction. State the outcome, population, unit, period and mechanism. A significant association alone cannot establish causality.
+
+## Plan the evidence
+Choose a design and identify confounding, selection and measurement risks.","## Xác định mục đích
+Phân biệt mô tả, giải thích và dự báo. Nêu kết quả, tổng thể, đơn vị phân tích, thời gian và cơ chế. Tương quan có ý nghĩa chưa chứng minh nhân quả.
+
+## Thiết kế bằng chứng
+Chọn thiết kế và nhận diện nhiễu, sai lệch chọn mẫu, sai số đo.","Frame one question on online-service trust. Specify the population, outcome and inferential limits.","Viết một câu hỏi về niềm tin dịch vụ trực tuyến. Xác định tổng thể, kết quả và giới hạn suy luận.","A good answer makes the unit and purpose explicit, names one plausible confounder and avoids causal claims from cross-sectional data.","Bài tốt nêu rõ đơn vị và mục đích, chỉ ra một yếu tố nhiễu hợp lý và không kết luận nhân quả từ dữ liệu cắt ngang.",,,,"Hair, Risher, Sarstedt & Ringle (2019), When to use and how to report PLS-SEM",https://doi.org/10.1108/EBR-11-2018-0203,published
+research-foundations-2,research-foundations,2,35,"Constructs, measurement and sampling","Khái niệm, thang đo và lấy mẫu",Connect theory to observed variables.,Gắn lý thuyết với các biến quan sát.,"Define each construct before adapting a scale; distinguish reflective indicators from formative composites. Specify inclusion rules and the population. Justify sample size using anticipated effects, precision, power or design-specific requirements—not a universal minimum.","Định nghĩa từng khái niệm trước khi điều chỉnh thang đo; phân biệt chỉ báo phản xạ và cấu thành. Nêu tiêu chí chọn mẫu và tổng thể. Giải thích cỡ mẫu theo hiệu ứng dự kiến, độ chính xác, lực kiểm định hoặc yêu cầu thiết kế, không dùng một ngưỡng chung.","Draft a measurement table for service quality, trust and intention. Record each indicator source and intended sampling method.","Lập bảng thang đo chất lượng dịch vụ, niềm tin và ý định. Ghi nguồn từng chỉ báo và phương pháp lấy mẫu.","Include operational definitions, scale origin, translation plan, pretest and sample-size rationale.","Có định nghĩa vận hành, nguồn thang đo, kế hoạch dịch, thử nghiệm và lý do cỡ mẫu.",,,,"Hair, Risher, Sarstedt & Ringle (2019), When to use and how to report PLS-SEM",https://doi.org/10.1108/EBR-11-2018-0203,published
+research-foundations-3,research-foundations,3,30,Data hygiene and ethics,Làm sạch dữ liệu và đạo đức,Prepare a reproducible data plan without leaking sensitive information.,Chuẩn bị quy trình tái lập mà không lộ dữ liệu nhạy cảm.,"Maintain a private codebook, raw-data snapshot and reproducible cleaning log. Document missing values, screening criteria and exclusions. Remove direct identifiers before sharing; consider indirect identification risks. For prediction, split the data before fitting preprocessing steps.","Lưu codebook riêng, bản dữ liệu gốc và nhật ký xử lý có thể tái lập. Ghi giá trị thiếu, tiêu chí sàng lọc và loại mẫu. Xóa định danh trực tiếp trước khi chia sẻ và cân nhắc nguy cơ định danh gián tiếp. Với dự báo, chia dữ liệu trước khi khớp tiền xử lý.",Create a cleaning checklist and share only the synthetic PLS example. Identify why a real survey needs consent and access controls.,Tạo checklist làm sạch và chỉ chia sẻ ví dụ PLS mô phỏng. Nêu vì sao khảo sát thật cần đồng ý và kiểm soát truy cập.,"Show clear provenance, explicit decisions and a separation between private raw data and distributable practice data.","Thể hiện nguồn gốc, quyết định xử lý rõ ràng và tách dữ liệu gốc riêng tư khỏi dữ liệu thực hành được chia sẻ.",,,pls-sem-demo,scikit-learn: Common pitfalls and recommended practices,https://scikit-learn.org/stable/common_pitfalls.html,published
+pls-sem-1,pls-sem,1,45,Build a PLS path model,Xây mô hình đường dẫn PLS,From theory to reflective indicators and hypothesized paths.,Từ lý thuyết đến chỉ báo phản xạ và giả thuyết.,"## Model specification
+The synthetic dataset has 240 simulated observations and nine ordinal indicators: SQ1–SQ3 (service quality), TR1–TR3 (trust), IN1–IN3 (intention), values 1–7. Treat them as illustrative reflective indicators. Specify SQ → TR, SQ → IN and TR → IN.
+
+Choose PLS-SEM for a justified research objective; model selection is not based only on non-normality.
+
+Optional external learning video: James Gaskin, SmartPLS 4 Tutorial Guide 1: Getting started (2023). The video uses its own example; use the synthetic SMARTRIVIA CSV for our practice.","## Đặc tả mô hình
+Dataset mô phỏng 240 quan sát và 9 chỉ báo thứ bậc: SQ1–SQ3 (chất lượng dịch vụ), TR1–TR3 (niềm tin), IN1–IN3 (ý định), giá trị 1–7. Giả định các chỉ báo phản xạ để minh họa. Đặt đường SQ → TR, SQ → IN và TR → IN.
+
+Chọn PLS-SEM nếu mục tiêu nghiên cứu phù hợp; không chỉ vì dữ liệu không chuẩn.
+
+Video tham khảo bên ngoài: James Gaskin, SmartPLS 4 Tutorial Guide 1: Getting started (2023). Video sử dụng ví dụ riêng; dùng CSV mô phỏng SMARTRIVIA cho bài thực hành này.","Import the CSV into your SEM software, draw the model and explain each hypothesized link. No real respondents are represented.","Nhập CSV vào phần mềm SEM, vẽ mô hình và giải thích từng giả thuyết. Không có người trả lời thật.",A correct model assigns the nine indicators to the intended constructs and states directional hypotheses with theoretical reasoning.,Mô hình đúng gán 9 chỉ báo vào các khái niệm phù hợp và nêu giả thuyết có lý do lý thuyết.,video,https://www.youtube.com/watch?v=duZ_m-G_hlU,pls-sem-demo,"Hair, Risher, Sarstedt & Ringle (2019), When to use and how to report PLS-SEM",https://doi.org/10.1108/EBR-11-2018-0203,published
+pls-sem-2,pls-sem,2,45,Measurement model assessment,Đánh giá mô hình đo lường,"Interpret loadings, reliability, AVE and HTMT.","Diễn giải hệ số tải, độ tin cậy, AVE và HTMT.","## Assess measurement before paths
+Inspect outer loadings, composite reliability, rho_A, AVE and HTMT. Common reference points for reflective indicators include loadings around .708, AVE ≥ .50, and HTMT below .85 or .90 depending on construct similarity. These are guidelines, not automatic delete rules. Investigate theory and content validity.","## Đánh giá đo lường trước cấu trúc
+Kiểm tra hệ số tải, độ tin cậy tổng hợp, rho_A, AVE và HTMT. Mốc tham khảo với thang đo phản xạ gồm loading khoảng .708, AVE ≥ .50 và HTMT dưới .85 hoặc .90 tùy độ tương đồng khái niệm. Đây là hướng dẫn, không phải quy tắc xóa chỉ báo tự động. Xem xét lý thuyết và giá trị nội dung.","Run the model and report loadings, reliability, AVE and HTMT. Explain one borderline result without automatically deleting items.","Chạy mô hình và báo cáo loading, reliability, AVE và HTMT. Giải thích một kết quả sát ngưỡng mà không tự động xóa chỉ báo.","Report actual software output, justified thresholds and limitations. Synthetic data may not meet every threshold; never modify data to force a result.","Báo cáo output thật, ngưỡng có lý do và hạn chế. Dữ liệu mô phỏng có thể không đạt mọi ngưỡng; không sửa dữ liệu để ép kết quả.",,,pls-sem-demo,SmartPLS: Discriminant validity assessment,https://smartpls.com/documentation/algorithms-and-techniques/validity-and-model-fit/discriminant-validity-assessment/,published
+pls-sem-3,pls-sem,3,55,Structural inference and prediction,Kiểm định cấu trúc và dự báo,Distinguish path inference from out-of-sample performance.,Phân biệt suy luận đường dẫn với dự báo ngoài mẫu.,"Check collinearity, paths, bootstrap confidence intervals, R² and effect sizes. Estimate indirect effects using a bootstrap interval. For predictive goals, evaluate holdout or cross-validated prediction against a benchmark; in-sample R² is not evidence of generalization.","Kiểm tra cộng tuyến, hệ số đường dẫn, khoảng tin cậy bootstrap, R² và cỡ hiệu ứng. Ước lượng ảnh hưởng gián tiếp bằng khoảng tin cậy bootstrap. Với mục tiêu dự báo, đánh giá ngoài mẫu hoặc kiểm định chéo với mô hình đối chứng; R² trong mẫu không chứng minh khả năng khái quát.","Report coefficients and intervals, then compare PLSpredict errors with a benchmark on the simulated indicators.","Báo cáo hệ số và khoảng tin cậy, sau đó so sánh sai số PLSpredict với đối chứng trên các chỉ báo mô phỏng.",Use the same prediction target and folds across models; discuss uncertainty and avoid claiming real effects from synthetic data.,Dùng cùng biến đích và phân chia dữ liệu giữa các mô hình; thảo luận bất định và không suy diễn hiệu ứng thực từ mô phỏng.,link,https://smartpls.com/documentation/algorithms-and-techniques/resampling-and-inference/bootstrapping/,pls-sem-demo,SmartPLS: PLSpredict,https://smartpls.com/documentation/algorithms-and-techniques/prediction-and-segmentation/predict/,published
+fsqca-1,fsqca,1,35,Calibration and set membership,Hiệu chỉnh và mức thuộc tập,Understand membership rather than ordinary scale scores.,Hiểu mức thuộc tập thay cho điểm thang đo thông thường.,"The synthetic example contains 48 artificial cases and already-calibrated memberships in readiness, resources, support and outcome. A membership of 0.8 expresses high degree of set membership, not an 80% probability. For raw variables, justify full membership, crossover and full nonmembership using substantive knowledge.","Ví dụ có 48 trường hợp nhân tạo với mức thuộc tập đã tạo sẵn: readiness, resources, support và outcome. Mức 0,8 biểu thị thuộc tập cao, không phải xác suất 80%. Với biến gốc, xác định ngưỡng thuộc hoàn toàn, điểm giao và không thuộc hoàn toàn theo căn cứ thực chất.",Describe the four sets and inspect their distributions. Explain why the provided memberships must not be calibrated twice.,Mô tả bốn tập hợp và xem phân bố. Giải thích vì sao không hiệu chỉnh hai lần dữ liệu mức thuộc đã cung cấp.,Define each set and its negation; flag cases near .5 and distinguish calibration choices from empirical results.,"Định nghĩa từng tập và phủ định; chú ý trường hợp gần .5, phân biệt quyết định hiệu chỉnh với kết quả thực nghiệm.",,,fsqca-demo,Charles Ragin: fs/QCA software and manuals,https://sites.socsci.uci.edu/~cragin/fsQCA/software,published
+fsqca-2,fsqca,2,50,Necessity and truth table,Điều kiện cần và bảng chân trị,Examine configurations and threshold decisions.,Xem xét cấu hình và quyết định ngưỡng.,"Assess necessity for outcome and its negation; report consistency and coverage. A condition X is approximately necessary when Y is mostly contained in X. For sufficiency, construct a truth table with frequency, consistency and PRI thresholds justified for the study; do not select cutoffs simply to maximize findings.","Đánh giá điều kiện cần cho kết quả và phủ định; báo cáo consistency và coverage. X gần như cần khi Y chủ yếu nằm trong X. Với điều kiện đủ, lập bảng chân trị có ngưỡng tần suất, consistency và PRI phù hợp nghiên cứu; không chọn ngưỡng chỉ để tối đa kết quả.",Run necessity and truth-table analysis. Compare at least two reasonable threshold choices and record the number of retained configurations.,"Chạy phân tích điều kiện cần và bảng chân trị. So sánh ít nhất hai lựa chọn ngưỡng hợp lý, ghi số cấu hình giữ lại.","Report the thresholds, configuration counts and any contradictory rows; do not confuse necessity with sufficiency.","Báo cáo ngưỡng, số cấu hình và dòng mâu thuẫn nếu có; không nhầm điều kiện cần với đủ.",,,fsqca-demo,Charles Ragin: fs/QCA software and manuals,https://sites.socsci.uci.edu/~cragin/fsQCA/software,published
+fsqca-3,fsqca,3,45,Solutions and sensitivity,Nghiệm cấu hình và độ nhạy,Interpret core/peripheral conditions carefully.,Diễn giải điều kiện cốt lõi và ngoại vi cẩn thận.,"Compare complex, parsimonious and intermediate solutions with explicit directional expectations. Core/peripheral labels depend on solution comparisons, not individual coefficient significance. Analyze high outcome and its negation separately. Check robustness to reasonable calibration and truth-table changes.","So sánh nghiệm phức tạp, tối giản và trung gian với kỳ vọng định hướng rõ. Cốt lõi/ngoại vi dựa trên so sánh nghiệm chứ không phải ý nghĩa hệ số riêng lẻ. Phân tích kết quả cao và phủ định riêng. Kiểm tra độ bền với thay đổi hiệu chỉnh và bảng chân trị hợp lý.","Create a configuration table with consistency and coverage, and discuss whether conclusions change under a sensitivity scenario.","Tạo bảng cấu hình với consistency, coverage và thảo luận kết luận thay đổi thế nào trong kịch bản độ nhạy.","Use logical notation correctly, state assumptions and avoid generalizing synthetic patterns to real organizations.","Dùng ký hiệu logic đúng, nêu giả định và không khái quát mẫu mô phỏng sang doanh nghiệp thật.",,,fsqca-demo,Charles Ragin: fs/QCA software and manuals,https://sites.socsci.uci.edu/~cragin/fsQCA/software,published
+mcdm-1,mcdm,1,35,Decision matrix and criteria,Ma trận quyết định và tiêu chí,"Define alternatives, units and preference direction.","Xác định phương án, đơn vị và hướng ưu tiên.","Six synthetic suppliers are described by cost_usd and lead_days (minimize), quality_score and service_score (maximize). Criteria must reflect the decision objective and avoid redundant double-counting. Check units, missing values and whether meaningful trade-offs are possible.","Sáu nhà cung cấp giả định có cost_usd và lead_days (tối thiểu), quality_score và service_score (tối đa). Tiêu chí cần phản ánh mục tiêu và tránh đếm lặp. Kiểm tra đơn vị, giá trị thiếu và khả năng đánh đổi.",Create a labeled decision matrix and justify why each criterion matters.,Tạo ma trận có nhãn và giải thích vì sao mỗi tiêu chí quan trọng.,"Correct benefit/cost direction, coherent units and no accidental use of synthetic_id as a criterion.","Đúng chiều lợi ích/chi phí, đơn vị nhất quán và không dùng synthetic_id làm tiêu chí.",,,mcdm-demo,"Hwang & Yoon (1981), Multiple Attribute Decision Making",https://doi.org/10.1007/978-3-642-48318-9,published
+mcdm-2,mcdm,2,50,TOPSIS and weights,TOPSIS và trọng số,Calculate one baseline ranking.,Tính xếp hạng cơ sở.,"Use vector normalization by column, multiply by stated weights (e.g. .30, .20, .30, .20), select positive and negative ideals according to criterion direction, compute Euclidean distances and relative closeness D−/(D++D−). State the convention before interpretation.","Dùng chuẩn hóa vector theo cột, nhân trọng số đã nêu (ví dụ .30, .20, .30, .20), chọn nghiệm lý tưởng dương và âm theo chiều tiêu chí, tính khoảng cách Euclid và độ gần D−/(D++D−). Nêu quy ước trước khi diễn giải.",Calculate the six scores in Excel and rank descending. Report the weights and intermediate matrices.,Tính điểm sáu phương án bằng Excel và xếp hạng giảm dần. Báo cáo trọng số và ma trận trung gian.,"Weights sum to one, cost ideals are minima, benefit ideals maxima; verify closeness scores are in [0,1].","Tổng trọng số bằng một, lý tưởng chi phí là nhỏ nhất và lợi ích là lớn nhất; kiểm tra điểm trong [0,1].",,,mcdm-demo,"Hwang & Yoon (1981), Multiple Attribute Decision Making",https://doi.org/10.1007/978-3-642-48318-9,published
+mcdm-3,mcdm,3,40,Sensitivity and fuzzy extensions,Độ nhạy và mở rộng fuzzy,Test stability rather than treating a rank as an absolute truth.,Kiểm tra ổn định thay vì coi thứ hạng là chân lý tuyệt đối.,"Vary criterion weights within explicitly justified scenarios; renormalize weights and re-evaluate rankings. Fuzzy extensions require a defined fuzzy representation, scale, aggregation, score/ranking rule and expert elicitation procedure. Do not label crisp data as fuzzy without a model.","Thay đổi trọng số theo kịch bản có lý do; chuẩn hóa lại và đánh giá thứ hạng. Mở rộng fuzzy cần dạng biểu diễn fuzzy, thang đo, quy tắc tổng hợp, chấm điểm/xếp hạng và quy trình chuyên gia rõ ràng. Không gắn nhãn fuzzy cho dữ liệu crisp nếu thiếu mô hình.",Compare baseline with a cost-priority and service-priority scenario. Record rank changes and potential trade-offs.,So sánh cơ sở với kịch bản ưu tiên chi phí và dịch vụ. Ghi đổi hạng và đánh đổi.,Explain which assumptions changed; present ranking instability transparently and outline next steps for expert-based fuzzy modeling.,Giải thích giả định thay đổi; trình bày minh bạch việc đổi hạng và đề xuất bước mô hình fuzzy dựa chuyên gia.,,,mcdm-demo,"Hwang & Yoon (1981), Multiple Attribute Decision Making",https://doi.org/10.1007/978-3-642-48318-9,published
+dea-1,dea,1,35,"Inputs, outputs and DMUs","Đầu vào, đầu ra và DMU",Define a meaningful benchmarking dataset.,Xác định bộ dữ liệu benchmarking có ý nghĩa.,"The dataset contains 16 synthetic logistics units with labor_hours and operating_cost inputs, processed_orders and on_time_orders outputs. Assess comparability of technologies and periods; avoid treating arbitrary units as DMUs. Overlapping outputs may double-count performance; discuss this before choosing a model.","Bộ dữ liệu có 16 đơn vị logistics giả định với đầu vào labor_hours, operating_cost và đầu ra processed_orders, on_time_orders. Đánh giá khả năng so sánh về công nghệ, thời kỳ; không coi đơn vị tùy ý là DMU. Đầu ra chồng lấn có thể đếm lặp hiệu quả; cần thảo luận trước khi chọn mô hình.","Inspect inputs and outputs, choose an input orientation and justify which outputs to include.","Kiểm tra đầu vào, đầu ra, chọn hướng đầu vào và giải thích đầu ra giữ lại.","Define homogeneous DMUs, check positive data, justify dimensions and discuss the modest number of cases.","Định nghĩa DMU đồng nhất, kiểm tra dữ liệu dương, giải thích số chiều và thảo luận số trường hợp nhỏ.",,,dea-demo,"Charnes, Cooper & Rhodes (1978), Measuring the efficiency of decision making units",https://doi.org/10.1016/0377-2217(78)90138-8,published
+dea-2,dea,2,55,CCR and BCC models,Mô hình CCR và BCC,Compare overall and pure technical efficiency.,Đối chiếu hiệu quả kỹ thuật tổng thể và thuần túy.,"Under an input-oriented envelopment model, minimize θ subject to weighted peer inputs not exceeding θ times the evaluated DMU inputs and weighted outputs meeting its outputs, λ ≥ 0. CCR assumes constant returns to scale; BCC adds the convexity constraint Σλ = 1 for variable returns. Compare radial scores under the same orientation.","Với bao dữ liệu hướng đầu vào, tối thiểu θ sao cho đầu vào tổ hợp tham chiếu không vượt θ lần đầu vào DMU đánh giá, đầu ra tổ hợp đạt ít nhất đầu ra DMU; λ ≥ 0. CCR giả định hiệu suất không đổi theo quy mô, BCC thêm ràng buộc lồi Σλ = 1 để mô tả hiệu suất biến đổi. So sánh điểm radial cùng hướng.",Run CCR and BCC input-oriented models using DEA software or a linear solver. Compute CCR/BCC scale efficiency for nonzero BCC scores.,Chạy CCR và BCC hướng đầu vào với phần mềm DEA hoặc bộ giải tuyến tính. Tính hiệu quả quy mô CCR/BCC khi BCC khác 0.,Scores are relative to the sample and model; typically 0 < CCR ≤ BCC ≤ 1 under these assumptions; inspect slacks separately.,Điểm tương đối theo mẫu và mô hình; thường 0 < CCR ≤ BCC ≤ 1 theo giả định này; xem xét slack riêng.,,,dea-demo,"Banker, Charnes & Cooper (1984), Technical and scale inefficiencies in DEA",https://doi.org/10.1287/mnsc.30.9.1078,published
+dea-3,dea,3,45,Peer targets and robustness,Mục tiêu tham chiếu và độ bền,Translate efficiency scores into cautious managerial insights.,Chuyển điểm hiệu quả thành hàm ý quản trị thận trọng.,"Compare peer sets, radial reduction and residual input/output slacks. Efficient units are relative frontier units, not necessarily universally best. Change one plausible output specification or remove one influential synthetic observation and examine whether the frontier changes.","So sánh tập tham chiếu, mức giảm radial và slack đầu vào/đầu ra. Đơn vị hiệu quả nằm trên biên tương đối, không hẳn tốt nhất phổ quát. Thay một đặc tả đầu ra hợp lý hoặc loại một quan sát mô phỏng có ảnh hưởng và xem biên thay đổi không.","Select one inefficient unit, report peer targets and compare results after an alternative specification.","Chọn một DMU chưa hiệu quả, báo cáo mục tiêu tham chiếu và so sánh với đặc tả thay thế.",Distinguish radial targets from slack adjustments and avoid treating estimates as operational mandates.,Phân biệt mục tiêu radial với điều chỉnh slack và không coi ước lượng là mệnh lệnh vận hành.,,,dea-demo,"Banker, Charnes & Cooper (1984), Technical and scale inefficiencies in DEA",https://doi.org/10.1287/mnsc.30.9.1078,published
+predictive-analytics-1,predictive-analytics,1,40,Prediction problem and holdout,Bài toán dự báo và tập giữ lại,Create an evaluation design before fitting a model.,Thiết kế đánh giá trước khi ước lượng.,"The synthetic dataset has 240 cases: usage_hours, service_score and price_index are predictors; target_score is a continuous simulated outcome. Split once into development and held-out test data. Fit preprocessing and tuning only on development folds. Do not use synthetic_id as a feature.","Bộ mô phỏng có 240 trường hợp: usage_hours, service_score và price_index là biến dự báo; target_score là kết quả liên tục nhân tạo. Chia tập phát triển và test giữ lại một lần. Ước lượng tiền xử lý và tinh chỉnh chỉ trên các fold phát triển. Không dùng synthetic_id làm đặc trưng.","Make a seeded split, e.g. 80/20, and define a mean-prediction baseline.","Chia dữ liệu có seed, ví dụ 80/20, và xác định đối chứng dự báo trung bình.",Holdout not used in fitting/scaling/tuning; same cases and same target for all model comparisons.,"Không dùng test để huấn luyện, chuẩn hóa, tinh chỉnh; cùng trường hợp và biến đích cho mọi so sánh.",,,prediction-demo,scikit-learn: Common pitfalls and recommended practices,https://scikit-learn.org/stable/common_pitfalls.html,published
+predictive-analytics-2,predictive-analytics,2,55,Linear regression and neural network,Hồi quy tuyến tính và mạng neural,Compare simple and nonlinear predictions.,Đối chiếu dự báo đơn giản và phi tuyến.,Fit linear regression and a small multilayer perceptron using a training-only preprocessing pipeline. Choose hyperparameters with development-data cross-validation and record random seeds. Flexible models can overfit this small dataset. Do not choose a winner based on training accuracy.,Huấn luyện hồi quy tuyến tính và mạng perceptron nhiều lớp nhỏ với pipeline tiền xử lý chỉ tập train. Chọn siêu tham số bằng kiểm định chéo trong tập phát triển và ghi seed. Mô hình linh hoạt có thể quá khớp với bộ nhỏ. Không chọn mô hình thắng dựa độ chính xác train.,Fit both models plus the mean baseline; compute held-out MAE and RMSE after tuning.,"Huấn luyện hai mô hình và đối chứng trung bình; tính MAE, RMSE trên test giữ lại sau tinh chỉnh.","Show the train-only scaling pipeline, hyperparameter choices and held-out errors. ANN need not outperform regression.","Trình bày pipeline chuẩn hóa train-only, lựa chọn siêu tham số và sai số ngoài mẫu. ANN không nhất thiết vượt hồi quy.",,,prediction-demo,scikit-learn: Common pitfalls and recommended practices,https://scikit-learn.org/stable/common_pitfalls.html,published
+predictive-analytics-3,predictive-analytics,3,35,Model comparison and limitations,So sánh mô hình và hạn chế,Communicate performance without causal or universal claims.,Trình bày hiệu năng mà không khẳng định nhân quả hay phổ quát.,MAE measures average absolute prediction error; RMSE penalizes larger errors more strongly. Inspect residuals and compare test performance with development estimates. Feature importance is model-dependent and does not establish causal influence. Real deployment requires validation on relevant data and monitoring.,MAE đo sai số tuyệt đối trung bình; RMSE phạt sai số lớn mạnh hơn. Kiểm tra phần dư và đối chiếu hiệu năng test với ước lượng phát triển. Tầm quan trọng biến phụ thuộc mô hình và không chứng minh tác động nhân quả. Triển khai thật cần xác thực trên dữ liệu phù hợp và giám sát.,"Write a one-page model card: use case, data, split, baselines, MAE/RMSE, constraints and responsible use.","Viết model card một trang: mục đích, dữ liệu, chia tập, đối chứng, MAE/RMSE, giới hạn và sử dụng có trách nhiệm.","Clearly label synthetic results, avoid using the model as an empirical research finding, and state conditions for external validation.","Gắn nhãn rõ kết quả mô phỏng, không dùng như phát hiện thực nghiệm và nêu điều kiện xác thực bên ngoài.",,,prediction-demo,scikit-learn: Common pitfalls and recommended practices,https://scikit-learn.org/stable/common_pitfalls.html,published
+research-writing-1,research-writing,1,40,Search and review protocol,Tìm kiếm và protocol tổng quan,Define a reproducible literature search.,Xây dựng tìm kiếm có thể tái lập.,"Specify the question, sources, dates, inclusion/exclusion criteria and search strings. Record screening decisions, duplicates and exclusions. PRISMA 2020 is a reporting guideline for systematic reviews, not itself a method for proving study quality.","Xác định câu hỏi, nguồn, thời gian, tiêu chí bao gồm/loại trừ và chuỗi tìm kiếm. Ghi quyết định sàng lọc, trùng lặp và loại trừ. PRISMA 2020 là hướng dẫn báo cáo tổng quan hệ thống, không tự chứng minh chất lượng nghiên cứu.",Draft a search protocol for PLS-SEM applications in sustainable supply chains. Separate research databases from search engines.,Soạn protocol tìm kiếm ứng dụng PLS-SEM trong chuỗi cung ứng bền vững. Phân biệt cơ sở dữ liệu nghiên cứu với công cụ tìm kiếm.,"Include exact search strings, dates, eligibility criteria and transparent screening process.","Có chuỗi tìm kiếm chính xác, thời điểm, tiêu chí chọn và quy trình sàng lọc minh bạch.",document,https://www.prisma-statement.org/prisma-2020-checklist,,PRISMA 2020 statement,https://www.prisma-statement.org/prisma-2020,published
+research-writing-2,research-writing,2,45,Paper appraisal and evidence map,Phản biện bài báo và bản đồ bằng chứng,"Separate results, interpretation and research gaps.","Phân biệt kết quả, diễn giải và khoảng trống.","Build an extraction table: citation, setting, question, constructs, sample, design, method, main findings, uncertainty and limitations. Verify references using DOI and the publisher. A paper in a reputable journal still requires scrutiny of its design and evidence; distinguish the authors’ claim from your evaluation.","Lập bảng trích xuất: trích dẫn, bối cảnh, câu hỏi, khái niệm, mẫu, thiết kế, phương pháp, phát hiện, bất định và hạn chế. Xác minh trích dẫn qua DOI và nhà xuất bản. Bài trên tạp chí uy tín vẫn cần đánh giá thiết kế và bằng chứng; phân biệt kết luận tác giả với nhận định của mình.","Choose one published paper with PLS-SEM. Write an original critical note with a documented DOI, one strength and one methodological limitation.","Chọn một bài PLS-SEM đã công bố. Viết ghi chú phản biện nguyên bản có DOI, một điểm mạnh và một hạn chế phương pháp.","Use your own wording, separate findings and critique, link the original and do not redistribute paywalled materials.","Dùng lời văn của mình, tách kết quả và phản biện, dẫn link gốc, không phát tán tài liệu trả phí.",,,,"Hair, Risher, Sarstedt & Ringle (2019), When to use and how to report PLS-SEM",https://doi.org/10.1108/EBR-11-2018-0203,published
+research-writing-3,research-writing,3,45,Transparent manuscript reporting,Báo cáo bản thảo minh bạch,"Connect the question, evidence, results and limitations.","Kết nối câu hỏi, bằng chứng, kết quả và hạn chế.","Build a manuscript outline from theory and design to analysis, findings and boundary conditions. Check whether methods and results align with the original plan. Report missing data, exclusions, uncertainties and robustness rather than only statistically significant results. Keep private data and unpublished drafts out of public course materials.","Lập đề cương bản thảo từ lý thuyết, thiết kế đến phân tích, phát hiện và điều kiện biên. Kiểm tra phương pháp và kết quả phù hợp kế hoạch. Báo cáo dữ liệu thiếu, loại mẫu, bất định và độ bền thay vì chỉ kết quả có ý nghĩa. Không đưa dữ liệu riêng tư và bản thảo chưa công bố vào học liệu public.",Draft a one-page IMRaD outline with a results checklist and three limitations.,Soạn đề cương IMRaD một trang với checklist kết quả và ba hạn chế.,"Make claims proportional to the design, cite sources correctly and mark illustrative results as synthetic.","Khẳng định tương xứng thiết kế, trích dẫn chính xác và gắn nhãn kết quả minh họa là mô phỏng.",,,,"Hair, Risher, Sarstedt & Ringle (2019), When to use and how to report PLS-SEM",https://doi.org/10.1108/EBR-11-2018-0203,published
+pls-evidence-foundations-01,pls-evidence-foundations,1,40,From a practical problem to a SEM model,Từ vấn đề thực tiễn đến mô hình SEM,"Understand latent variables, indicators, hypotheses and the two models.","Hiểu biến tiềm ẩn, chỉ báo, giả thuyết và sự khác nhau giữa đo lường và cấu trúc.","## Intuition
+Trust is not directly observable; items TR1–TR3 can represent it. System quality (SQ) and intention (IN) are other constructs. The measurement model links constructs to indicators; the structural model proposes SQ → TR → IN and SQ → IN.
+
+## Academic layer
+Identify the unit of analysis, endogenous/exogenous constructs and estimand. PLS-SEM estimates composite scores; common-factor CB-SEM targets a different model. Choose from theory and research goals. Cross-sectional path associations do not establish causation.
+
+## Source case
+Nguyen et al. surveyed 400 Vietnamese SME respondents using integrated TOE–TPB. Hair and Alamer provide an educational example.
+
+## Workflow
+Define the research question, constructs, hypothesized mechanisms, scales, sampling and analysis plan before examining significance.
+
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[04] Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257","## Tầng 1 — Trực giác
+Khách hàng đánh giá app thanh toán. Ta không nhìn thấy trực tiếp niềm tin (TR), nhưng có thể hỏi ba câu về sự đáng tin, an tâm và năng lực. Tương tự chất lượng hệ thống (SQ) và ý định sử dụng (IN). Mỗi khái niệm cần định nghĩa rõ; mỗi câu hỏi là một chỉ báo.
+
+## Tầng 2 — Mô hình
+Mô hình đo: TR → TR1, TR2, TR3 (phản xạ). Mô hình cấu trúc: SQ → TR → IN, cùng SQ → IN. Nếu SQ là nguyên nhân giả định của TR, giả thuyết H1 là SQ liên hệ dương với TR trong mô hình, không phải khẳng định nhân quả từ tương quan. Xác định đơn vị phân tích (khách hàng), biến nội sinh (TR, IN), ngoại sinh (SQ).
+
+## Tầng 3 — Hàn lâm
+SEM không chỉ là chạy nhiều hồi quy. Nó yêu cầu đặc tả cấu trúc và đo lường, xét sai số đo và lập luận estimand. PLS-SEM dùng điểm cấu trúc/composite được ước lượng; CB-SEM thường tập trung vào mô hình nhân tố chung và tái tạo hiệp phương sai. Chọn theo mục tiêu và mô hình, không chỉ cỡ mẫu. 
+
+## Case thật
+Nguyen et al. (2024) tích hợp TOE với TPB để lý giải ý định áp dụng CBEC của SMEs Việt Nam; 400 người trả lời. Hãy phân biệt tiền tố công nghệ và ý định. Hair & Alamer (2022) cung cấp một ví dụ giáo dục hoàn chỉnh.
+
+## Quy trình
+1. Viết câu hỏi có đối tượng, biến kết quả và bối cảnh. 2. Định nghĩa từng cấu trúc từ lý thuyết. 3. Đề xuất mũi tên và cơ chế. 4. Xác định thang đo và dữ liệu cần thu. 5. Ghi mô hình và giả thuyết trước khi nhìn p-value.
+
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[04] Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257","Draw the model, define three indicators per construct and three hypotheses. Inspect the 240-row synthetic CSV; synthetic_id is not an indicator.","Vẽ sơ đồ SQ → TR → IN, thêm SQ → IN; ghi 3 chỉ báo cho mỗi cấu trúc và 3 giả thuyết, xác định đơn vị phân tích. Mở CSV mô phỏng 240 dòng, xác nhận mỗi dòng là một trường hợp, synthetic_id không phải chỉ báo.",4 model/arrows; 2 definitions; 2 unit; 2 causal limits.,4 điểm: mô hình/chiều mũi tên; 2: định nghĩa cấu trúc; 2: đơn vị phân tích; 2: giới hạn nhân quả.,,,pls-sem-demo,Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example,https://doi.org/10.1016/j.rmal.2022.100027,published
+pls-evidence-foundations-02,pls-evidence-foundations,2,45,Scale design and data preparation,Thiết kế thang đo và chuẩn bị dữ liệu,"Build a codebook and a justified, reproducible cleaning plan.","Tạo codebook, làm sạch mẫu có căn cứ và chuẩn bị dữ liệu tái lập.","## Data structure
+Each row is a case; each column an indicator. Missing is not zero. Codebook: label, construct, scale, source, coding, missing rule and reverse scoring (1–7: 8−X). Keep identifiers out of public data.
+
+## Design
+Pilot comprehension and preregister exclusions. Calculate sample size using the smallest meaningful effect, alpha, power and target test; use simulation for complex indirect/group effects. A ten-times rule is not a power guarantee.
+
+## Source cases
+Ringle et al. emphasize data usability (supplied HTML only contains the abstract); Zulu and Nkuna give a data repository and 281 observations.
+
+## Practice
+Import UTF-8 data; check ranges, missingness, duplicates, distributions and reverse-coded items. Preserve raw data and versioned cleaning logs.
+
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094","## Tầng 1
+Một hàng là một người, một cột là một chỉ báo. Ví dụ IN1–IN3 dùng 1–7, 1 = hoàn toàn không đồng ý, 7 = hoàn toàn đồng ý. Thiếu không phải 0. Không đưa tên, email, mã sinh viên vào bộ học liệu công khai.
+
+## Tầng 2
+Lập codebook: mã cột, nội dung tự diễn giải, cấu trúc, thang, hướng, reverse coding (thang 1–7: X_mới = 8−X), nguồn, missing. Pilot kiểm tra người trả lời hiểu đúng; ghi tiêu chí thời gian trả lời bất thường, thiếu dữ liệu, mẫu ngoài đối tượng; không loại theo việc làm p-value đẹp. Đăng ký quy tắc xử lý trước.
+
+## Tầng 3
+Cỡ mẫu dựa trên hiệu ứng tối thiểu có ý nghĩa, alpha, power, mô hình và phép kiểm định chính (ví dụ kiểm định R² increase bằng F-test trong hồi quy xấp xỉ; test một hệ số có thể dùng kiểm định tương ứng). Không dùng 10-times rule như bảo đảm. Với mediation/moderation/MGA, nên mô phỏng power cho hiệu ứng/nhóm cần kiểm. Ghi sampling frame, phương pháp tuyển, tỷ lệ phản hồi, mất mẫu và giới hạn ngoại suy. 
+
+## Case thật
+Ringle et al. (2023) nhấn mạnh dữ liệu phù hợp thiết kế và tiêu chí chất lượng; nguồn HTML chỉ có abstract. Zulu & Nkuna (2022) minh họa data article có kho Mendeley, 281 người. Khi dùng dữ liệu gốc, kiểm tra điều khoản truy cập, giấy phép và ẩn danh.
+
+## Thao tác
+Mở CSV bằng Excel hoặc import vào công cụ SEM; chọn UTF-8, xem missing, range, duplicate ID, phân phối và câu đảo. Lưu file nguyên trạng riêng, script làm sạch và bản đã xử lý. Ghi software/version, script, seed nếu có.
+
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094","Create a nine-item codebook (proposed labels, not original survey wording), prespecify exclusion rules and plan a power calculation.","Codebook cho 9 cột trong pls-sem-demo (nội dung tự đề xuất, vì tệp chỉ có tên biến); mô tả thang 1–7. Thiết kế quy tắc loại mẫu và ước lượng power cần làm, không tự bịa kết quả power.",3 codebook; 3 checks; 2 power plan; 2 privacy.,3 điểm codebook; 3 kiểm tra dữ liệu; 2 kế hoạch power; 2 bảo mật.,link,https://data.mendeley.com/datasets/5z37z85jck/1,pls-sem-demo,A perspective on using partial least squares structural equation modelling in data articles,https://doi.org/10.1016/j.dib.2023.109074,published
+pls-evidence-foundations-03,pls-evidence-foundations,3,45,"Reflective, formative and higher-order constructs","Phản xạ, cấu tạo và cấu trúc bậc cao","Distinguish measurement direction, loadings, weights and criteria.","Phân biệt chiều logic của khái niệm, loading, weight và tiêu chí đánh giá tương ứng.","## Intuition
+Reflective indicators are manifestations; formative indicators define a composite. Ask whether deleting an indicator changes construct meaning.
+
+## Formal layer
+Reflective x_i=λ_iη+ε_i; under the standardized simple model λ² is explained indicator variance. Composite C=sum(w_i x_i); weights are relative contributions.
+
+## Assessment
+Reflective: reliability, convergent and discriminant validity. Formative: content, redundancy where appropriate, VIF and weight/loading relevance. Do not mechanically apply alpha/AVE to a formative composite. Higher-order constructs require theory and a clearly documented estimation approach.
+
+## Cases
+Hair et al. Tables 2–3 distinguish assessment; Hair and Alamer construct achievement from GPA and teacher evaluation; Sharma et al. use a higher-order SMS perception construct.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919","## Tầng 1
+Nhiệt độ gây ra các biểu hiện trên nhiều nhiệt kế: tương tự phản xạ. Năng lực số tạo nên bởi kỹ năng, hạ tầng và quản trị: tương tự cấu tạo. Không quyết định theo phần mềm; hỏi nếu bỏ chỉ báo, nghĩa khái niệm có thay đổi không?
+
+## Tầng 2
+Phản xạ: x_i = λ_i η + ε_i. Loading λ cho biết mức độ liên hệ chỉ báo với cấu trúc; λ² là tỷ lệ phương sai chỉ báo được giải thích khi chuẩn hóa theo mô hình phản xạ đơn giản. Cấu tạo/composite: C = Σw_i x_i; weight thể hiện đóng góp tương đối có điều kiện trên các thành phần khác. Có thể weight không ý nghĩa nhưng loading và nội dung vẫn có vai trò.
+
+## Tầng 3
+Phản xạ: độ tin cậy, hội tụ, phân biệt. Cấu tạo: nội dung, redundancy với chuẩn phù hợp, collinearity, outer weights và relevance. Không áp dụng alpha/AVE như chuẩn loại chỉ báo của composite cấu tạo. Mô hình bậc cao cần đặc tả mỗi tầng và cách ước lượng (ví dụ two-stage), tránh đếm trùng chỉ báo, kiểm tra quan hệ khái niệm.
+
+## Case
+Hair et al. (2020), Bảng 2–3, phân tách quy trình CCA. Hair & Alamer tạo achievement từ GPA và đánh giá của giảng viên. Sharma et al. (2021) dùng nhận thức quảng cáo SMS bậc cao; xem cách tác giả xác lập thành phần thay vì tự gán.
+
+## Sai lầm
+Loading lớn không đủ để kết luận thang đo hợp lệ; một biến formative không phải biến phản xạ chỉ vì các thành phần tương quan.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919","Classify trust items, logistics readiness components and achievement measures. Explain deletion consequences and construct-specific assessment.","Phân loại: trust gồm 3 biểu hiện; logistics readiness gồm nhân lực, tài chính, công nghệ; achievement gồm GPA và đánh giá. Giải thích hậu quả bỏ chỉ báo và lập checklist cho từng mô hình.",4 logic; 3 equations/direction; 3 appropriate checklist.,4 điểm logic; 3 phương trình/chiều; 3 checklist đúng loại.,,,,Assessing measurement model quality in PLS-SEM using confirmatory composite analysis,https://doi.org/10.1016/j.jbusres.2019.11.069,published
+pls-evidence-foundations-04,pls-evidence-foundations,4,55,"Loadings, reliability and AVE: calculation and interpretation","Loading, độ tin cậy và AVE: tính và diễn giải",Calculate AVE and composite reliability and avoid mechanical item deletion.,"Tự tính AVE và composite reliability, nhận diện trường hợp không nên xóa chỉ báo.","## Worked synthetic example
+Loadings .80,.75,.70 explain .64,.5625,.49 of standardized indicator variance. AVE=.5642. Under standardized uncorrelated errors, rho_C=(sum λ)²/[(sum λ)²+sum(1−λ²)]=5.0625/6.37≈.795. Alpha, rho_A and rho_C differ.
+
+## Interpretation
+Common guidelines: loading around .708, reliability .70–.95, AVE ≥.50. These are contextual diagnostics, not universal laws. Preserve content validity and investigate reverse coding or redundancy before deletion.
+
+## Software
+Fit SQ/TR/IN with three indicators each; export outer loadings and reliability. Recalculate AVE/CR, record software/settings. Source: Hair et al. Table 2 and Hair & Alamer applied example.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","## Tầng 1
+Nếu ba câu đo niềm tin đều phản ánh tốt niềm tin, ta kỳ vọng các câu đồng biến. Loading 0,80 nghĩa là phần phương sai được giải thích khoảng 0,64 theo mô hình chuẩn hóa.
+
+## Tầng 2 — Ví dụ giả lập (không phải kết quả bài báo)
+Ba loading 0,80; 0,75; 0,70. AVE = (0,64+0,5625+0,49)/3 = 0,5642. Với chỉ báo chuẩn hóa và sai số không tương quan, ρC = (Σλ)²/[(Σλ)²+Σ(1−λ²)] = 2,25²/(5,0625+1,3075) ≈ 0,795. Tính lại bằng Excel. Alpha, rho_A và rho_C không hoàn toàn giống nhau; alpha dựa vào tương quan/covariance giữa item với giả định riêng, rho_A là ước lượng khác, không suy từ CR.
+
+## Tầng 3
+Tham chiếu kinh nghiệm: λ khoảng 0,708, độ tin cậy khoảng 0,70–0,95, AVE ≥0,50; cân nhắc mục đích, thang mới, nội dung, bất định. Loading 0,40–0,70 có thể cân nhắc nếu cải thiện hội tụ/độ tin cậy và không mất nội dung; đừng xóa tự động. Độ tin cậy cực cao có thể phản ánh trùng lặp.
+
+## Thực hành
+Trong SmartPLS, tạo mô hình 3 cấu trúc với 3 chỉ báo mỗi cấu trúc, chạy PLS algorithm; xuất outer loadings, construct reliability and validity. Đối chiếu công thức AVE/CR với output, kiểm tra mã hóa đảo chiều. Các tên menu có thể khác phiên bản.
+
+## Nguồn
+Hair, Howard & Nitzl (2020), Bảng 2; Hair & Alamer (2022), hướng dẫn applied example.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","Recalculate the example, fit the Academy data and export measurement statistics. Justify retaining/removing a hypothetical .63 loading.","Tính lại ví dụ; sau đó chạy mô hình trên dataset Academy, lưu bảng loading, alpha, rho_A, rho_C, AVE. Với một loading 0,63, đưa ra quyết định giữ/loại có lý do. Không mặc định kết quả CSV trùng ví dụ.",4 calculations; 3 interpretation; 3 justified decision.,4 công thức; 3 giải thích; 3 quyết định có căn cứ.,,,pls-sem-demo,Assessing measurement model quality in PLS-SEM using confirmatory composite analysis,https://doi.org/10.1016/j.jbusres.2019.11.069,published
+pls-evidence-foundations-05,pls-evidence-foundations,5,50,"HTMT, formative indicators and measurement checklist","HTMT, chỉ báo cấu tạo và checklist đo lường","Assess discriminant validity, redundancy, collinearity and weights.","Kiểm tra giá trị phân biệt, redundancy, đa cộng tuyến và trọng số.","## Worked example
+Cross-trait average correlation .56 and within-trait averages .70/.80 give HTMT=.56/sqrt(.56)=.748. Justify .85 or .90 thresholds and bootstrap inference; verify the HTMT variant.
+
+## Formative check
+VIF=1/(1−R²); .75 yields 4. Examine collinearity, content validity, redundancy with a justified criterion, bootstrapped weights and absolute relevance.
+
+## Critical link
+Hair et al. Tables 2–3; Ringle et al. abstract notes adjusted HTMT; Kante and Michel report only four papers using HTMT. Reporting frequency is not a quality standard.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291","## Tầng 1
+Trust và satisfaction có thể gần nhau nhưng không đồng nghĩa. Nếu các câu đo trust liên hệ quá mạnh với câu satisfaction, có thể người trả lời không phân biệt hai khái niệm.
+
+## Tầng 2
+HTMT là tỷ số tương quan giữa các trait so với trong cùng trait (thường dùng độ lớn tương quan). Ví dụ giả lập, trung bình tương quan chéo = 0,56, trong hai nhóm = 0,70 và 0,80, HTMT≈0,56/√(0,70×0,80)=0,748. Mốc 0,85 (khái niệm khác biệt) hoặc 0,90 (gần nhau) là hướng dẫn có căn cứ. Bootstrap CI so với 1 hoặc ngưỡng được xác định trước theo phương pháp. Đọc HTMT đúng biến thể, không nhầm với Fornell–Larcker.
+
+## Tầng 3
+Formative/composite: nếu một thành phần được hồi quy từ các thành phần khác với R²=0,75, VIF=1/(1−0,75)=4. VIF cao làm weight khó ổn định; xem mốc tham chiếu 3 hoặc 5 phù hợp bối cảnh. Redundancy analysis cần tiêu chuẩn khác đo cùng nội dung; bootstrap trọng số, phân biệt đóng góp tuyệt đối và tương đối.
+
+## Case thật
+Hair et al. (2020) Bảng 2–3; Ringle et al. (2023) abstract đề cập biến thể HTMT điều chỉnh. Kante & Michel (2023) báo chỉ 4 trong 21 bài dùng HTMT, minh họa sự cần thiết kiểm tra report chứ không đồng nhất tần suất với chuẩn.
+
+## Gate
+Chỉ chuyển sang cấu trúc khi nội dung và chất lượng đo được đánh giá; ghi vấn đề chưa giải quyết, không làm sạch bằng cách lặp xóa item không có lý thuyết.
+
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291","Compute HTMT/VIF examples, export HTMT on the reflective dataset, design a formative checklist for readiness without misusing the dataset.","Tính HTMT và VIF ví dụ; xuất HTMT từ dataset phản xạ. Soạn checklist formative cho readiness bằng dữ liệu giả định, không chạy formative vô căn cứ trên bộ SQ/TR/IN.",4 calculation; 3 thresholds; 3 appropriate checklist.,4 tính đúng; 3 giải thích threshold; 3 checklist theo loại.,,,pls-sem-demo,Assessing measurement model quality in PLS-SEM using confirmatory composite analysis,https://doi.org/10.1016/j.jbusres.2019.11.069,published
+pls-evidence-inference-01,pls-evidence-inference,1,60,"Structural model: coefficients, bootstrap, CIs, R² and f²","Mô hình cấu trúc: β, bootstrap, CI, R² và f²","Interpret paths, uncertainty and practical magnitude.","Đọc đường dẫn, bất định và ý nghĩa thực tiễn; tách hệ số khỏi độ phù hợp.","## Interpretation
+A standardized β=.40 represents a .40-SD association per SD of X, conditional on other modeled predictors. Not a 40% increase.
+
+## Bootstrap
+Resample cases and re-estimate the pipeline (e.g. 5,000/10,000 resamples, declared seed and 95% two-sided CI). Report β, t/SE, p, CI, f² and inner VIF. CI excluding zero is not causal identification.
+
+## Worked example
+R² full=.50, excluded=.44 gives f²=.12. R² measures in-sample explained variance, not holdout performance. SRMR is supplementary. Zulu and Nkuna Table 7: trust→intention .282; quality direct .097, p=.276; check mediation before interpreting.
+
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[04] Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257","## Tầng 1
+β = 0,40 chuẩn hóa nghĩa là khi X tăng 1 độ lệch chuẩn, Y dự kiến tăng 0,40 độ lệch chuẩn, giữ các biến khác trong phương trình không đổi. Không phải tăng 40% doanh số.
+
+## Tầng 2
+Bootstrap lấy lại mẫu các trường hợp có hoàn lại, ước lượng lại pipeline, tạo phân phối ước lượng. Dùng ví dụ 5.000 hoặc 10.000 lần với seed và CI 95%; lựa chọn hai phía trừ khi giả thuyết một phía có căn cứ định trước. CI [0,15; 0,62] loại 0, nhưng không kết luận nhân quả. Báo β, SE hoặc t, p, CI, f² và kiểm tra inner VIF. Không viết p=0; ghi p<0,001 theo độ chính xác báo cáo.
+
+## Tầng 3 — Ví dụ giả lập
+R² IN=0,50 (mô hình đầy đủ), bỏ SQ khỏi phương trình IN có R²=0,44. f²=(0,50−0,44)/(1−0,50)=0,12. So mốc tham chiếu 0,02/0,15/0,35 một cách theo bối cảnh. R² trong mẫu không phải khả năng dự báo dữ liệu mới. SRMR chỉ là thông tin bổ sung; không dùng một ngưỡng để chứng minh toàn mô hình đúng.
+
+## Case
+Zulu & Nkuna (2022) Table 7: trust → intention 0,282, product quality → intention 0,097 (p=0,276). Không đồng nghĩa chất lượng vô tác dụng: còn đường gián tiếp.
+
+## Thao tác
+Chạy bootstrap trên mô hình đã đánh giá đo lường; chọn CI và lưu output. Tạo bảng Hypothesis | β | CI | p | f² | decision. So sánh ý nghĩa thống kê và ý nghĩa thực tế.
+
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[04] Nguyen, C. Q., Nguyen, A. M.-T., & Tran, P. (2024). Assessing the critical determinants of cross-border E-commerce adoption intention in Vietnamese small and medium-sized enterprises: PLS-SEM algorithm approach. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100257. https://doi.org/10.1016/j.joitmc.2024.100257","Bootstrap the three paths, report a results table and compute hypothetical f². Explain why β is not a percentage.","Chạy bootstrap cho SQ→TR, TR→IN, SQ→IN. Báo bảng 3 đường; tính f² từ R² giả định và giải thích vì sao không thể đọc β là phần trăm.",4 reporting; 3 f²/CI; 3 practical interpretation and limits.,4 báo cáo; 3 f²/CI; 3 ý nghĩa thực tiễn và giới hạn.,,,pls-sem-demo,Data modelling of subsistence retail consumer purchase behavior in South Africa,https://doi.org/10.1016/j.dib.2022.108094,published
+pls-evidence-inference-02,pls-evidence-inference,2,50,"Simple mediation: direct, indirect and total effects","Trung gian đơn: tác động trực tiếp, gián tiếp và tổng",Compute the product of paths and test specific indirect effects.,Tính tích đường dẫn và kiểm định gián tiếp riêng biệt.,"## Formula
+TR=a·SQ+e; IN=c′·SQ+b·TR+e. Indirect=ab; total=c′+ab in a simple linear model. Synthetic a=.50, b=.40, c′=.15 → indirect=.20, total=.35. Bootstrap the product, not merely the individual paths.
+
+## Evidence
+Zulu and Nkuna Tables 7–8: a=.475, b=.529, indirect=.252, direct=.097 (p=.276). Garg et al. investigate emotional advertising with 525 respondents.
+
+## Nuance
+Distinguish complementary, competitive and indirect-only statistical patterns; VAF can be unstable near zero total effects. Causal mediation requires stronger temporal/confounding assumptions than a survey establishes.
+
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094
+[08] Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118","## Tầng 1
+Chất lượng app (SQ) nâng niềm tin (TR), niềm tin thúc đẩy ý định (IN). TR là cơ chế trung gian, không phải yếu tố làm thay đổi độ mạnh của đường SQ→IN.
+
+## Tầng 2
+TR=a·SQ+e; IN=c′·SQ+b·TR+e. Gián tiếp a×b; tổng c′+ab trong mô hình tuyến tính đơn giản không tương tác. Ví dụ giả lập a=0,50, b=0,40, c′=0,15: indirect=0,20; total=0,35. Bootstrap trực tiếp tích hệ số; không yêu cầu total effect có ý nghĩa trước. CI ví dụ [0,08;0,32] là minh họa, không phải output dataset.
+
+## Tầng 3
+Trung gian bổ sung nếu direct và indirect có cùng dấu, cạnh tranh nếu khác dấu; khi direct không ý nghĩa và indirect có ý nghĩa, có thể mô tả indirect-only về mặt thống kê, không chứng minh full causal mediation. VAF có thể bất ổn khi total hiệu ứng gần 0 hoặc trái dấu; không dùng ngưỡng VAF làm phán quyết duy nhất.
+
+## Case thật
+Zulu & Nkuna Table 7–8: a=0,475, b=0,529, indirect=0,252, direct=0,097 (p=0,276). Mẫu 281 người; bài ghi gián tiếp chất lượng có ý nghĩa. Garg et al. nghiên cứu quảng cáo cảm xúc trên 525 người, mở rộng cơ chế tâm lý.
+
+## Thao tác
+Chạy bootstrap; xem Specific Indirect Effects và Direct/Total Effects. Lưu CI cho mỗi đường gián tiếp, không chỉ p-value của a/b. Viết một câu kết quả và một câu giới hạn thiết kế.
+
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094
+[08] Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118",Compute both products; fit the Academy mediation model and export the indirect CI. Interpret an indirect-only pattern without causal claims.,"Tính tích nguồn [06] và ví dụ, rồi chạy mô hình SQ→TR→IN; xuất CI specific indirect. Viết diễn giải nếu direct không ý nghĩa nhưng indirect có ý nghĩa.",4 calculations; 3 CI; 3 cautious interpretation.,4 tính; 3 CI đúng; 3 diễn giải thận trọng.,,,pls-sem-demo,Data modelling of subsistence retail consumer purchase behavior in South Africa,https://doi.org/10.1016/j.dib.2022.108094,published
+pls-evidence-inference-03,pls-evidence-inference,3,50,"Moderation: interaction, simple slopes and visualization","Điều tiết: tương tác, simple slopes và biểu đồ",Understand how a relationship changes across moderator values.,Hiểu khi nào một quan hệ thay đổi theo mức moderator.,"## Worked example (hypothetical)
+Y=.30X+.20W+.15XW. At W=−1,0,+1, slopes are .15,.30,.45. For X=−1,0,+1 the predicted Y values are respectively [−.35,−.20,−.05], [−.30,0,.30], [−.25,.20,.65]. Plot on common axes.
+
+## Inference
+Include main effects and interaction; select implementation (e.g. two-stage) based on measurement. Bootstrap interaction and conditional slopes/CI. Centering improves interpretation but does not eliminate all collinearity.
+
+## Source audit
+Akter et al. Table 5 reports interaction β=.049, p=.983 despite abstract claims. A direct moderator path is not moderation. Le and Ngoc illustrate positive interactions.
+
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381
+[05] Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100","## Tầng 1
+Niềm tin có thể giúp ý định mua mạnh hơn khi hệ thống tốt. Moderator W thay đổi độ dốc X→Y, khác mediator M giải thích cơ chế đi qua một biến.
+
+## Tầng 2 — Số liệu giả định
+Y=0,30X+0,20W+0,15XW. Độ dốc dY/dX=0,30+0,15W. W chuẩn hóa thấp (−1 SD): 0,15; trung bình (0): 0,30; cao (+1 SD): 0,45. Với X=[−1,0,1], ở W thấp, Y=[−0,35;−0,20;−0,05]; W giữa [−0,30;0;0,30]; W cao [−0,25;0,20;0,65]. Vẽ 3 đường trên cùng trục X/Y; không tách W thành nhóm thật.
+
+## Tầng 3
+Tạo tương tác theo cách phù hợp mô hình đo lường, ví dụ two-stage (điểm cấu trúc rồi tích). Bao gồm hiệu ứng chính X,W. Bootstrap β_interaction và conditional slopes/CI; mean centering hỗ trợ diễn giải chứ không đảm bảo hết collinearity. Vùng Johnson–Neyman có thể hữu ích nếu phương pháp hỗ trợ và miền dữ liệu đủ.
+
+## Case phản biện
+Akter et al. (2024) abstract nêu moderation, nhưng Table 5 H5b β=0,049, p=0,983: bằng chứng bảng không ủng hộ. Đường W→Y có ý nghĩa không thay thế tương tác. Le & Ngoc (2024) báo tương tác dương trong mẫu Gen Z.
+
+## Chú ý
+Không áp dụng biến W mới vô căn cứ trên dataset SQ/TR/IN; dùng bảng giả lập để học slopes, rồi thiết kế khảo sát có W độc lập.
+
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381
+[05] Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100","Plot the three hypothetical lines, calculate slopes, state a moderation hypothesis, and audit H5b of [13].",Vẽ 3 đường giả lập trong Excel; tính slope và viết H điều tiết. Đọc H5b của [13] và giải thích vì sao không được khẳng định moderation.,4 plot/slopes; 3 interaction; 3 audit.,4 đồ thị/slope; 3 hiểu interaction; 3 audit đúng.,,,,The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches,https://doi.org/10.1016/j.joitmc.2024.100381,published
+pls-evidence-inference-04,pls-evidence-inference,4,55,"Out-of-sample prediction: PLSpredict, RMSE and benchmarks","Dự báo ngoài mẫu: PLSpredict, RMSE và benchmark","Separate R², traditional Q² and Q²_predict; prevent leakage.","Phân biệt R², Q² truyền thống và Q²_predict; tránh leakage.","## Worked synthetic example
+Actual [3,5,4], predictions [2,5,6]: RMSE=sqrt(5/3)=1.291; MAE=1. Mean-like benchmark [4,4,4] gives RMSE=.816, better.
+
+## Academic distinction
+In-sample R² and traditional blindfolding Q² are not holdout evaluation. PLSpredict uses folds and predictive errors; compare Q²_predict against naïve benchmarks, then RMSE/MAE against linear-model results on the same cases. CVPAT may test predictive differences if available. Fit preprocessing inside training folds.
+
+## Source
+Hair & Alamer Table 1 reports .540/.989 versus LM .589/1.077 at two indicators. This is an example, not proof of universal advantage.
+
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919","## Tầng 1
+Học thuộc 100 câu kiểm tra cũ không bảo đảm làm tốt đề mới. Mô hình khớp mẫu tốt cũng chưa chắc dự báo tốt người dùng mới.
+
+## Tầng 2
+Train/test: fit trên train, dự báo test chưa nhìn. RMSE=√mean((y−ŷ)²), MAE=mean(|y−ŷ|). Ví dụ giả lập y=[3,5,4], ŷ=[2,5,6]: errors=[1,0,−2], RMSE=√(5/3)=1,291; MAE=1. So benchmark dự báo [4,4,4] có RMSE=√(2/3)=0,816: mô hình giả lập kém benchmark dù giải thích hợp lý.
+
+## Tầng 3
+Blindfolding Q² là đánh giá predictive relevance theo thiết kế omission, không thay thế đánh giá thực sự ngoài mẫu. PLSpredict dùng folds và dự đoán chỉ báo/outcome, Q²_predict >0 nghĩa là tốt hơn benchmark ngây thơ dùng giá trị trung tâm theo định nghĩa triển khai; sau đó so RMSE/MAE với LM benchmark trên cùng cases. Công cụ hỗ trợ CVPAT có thể kiểm định chênh lệch khả năng dự báo. Tất cả transform/selection phải fit trong train; không dùng điểm latent từ toàn bộ mẫu để đánh giá holdout nếu dẫn tới leakage.
+
+## Nguồn thật
+Hair & Alamer (2022) Table 1: PLS vs LM RMSE ach1 0,540 vs 0,589; ach2 0,989 vs 1,077. Đọc đây là benchmark cụ thể, không phải chứng minh SEM tốt hơn ML.
+
+## Thao tác
+Nếu công cụ có PLSpredict, chọn folds/repetitions phù hợp, đặt seed nếu có, lưu bảng chỉ báo và benchmark. Với dataset prediction-demo, có thể thực hành split/hồi quy đơn giản ngoài SEM; dữ liệu đó không phải thang đo latent.
+
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919","Calculate errors, split prediction-demo with a seed and compare mean versus linear regression; alternatively use PLSpredict on SQ/TR/IN. Document leakage controls.","Tính RMSE/MAE, dùng prediction-demo chia train/test có seed, so dự báo trung bình với hồi quy đơn giản; hoặc chạy PLSpredict trên SQ/TR/IN tại công cụ hỗ trợ. Ghi quy trình tránh leakage.",4 calculation; 3 split/benchmark; 3 explanation/prediction.,4 phép tính; 3 split/benchmark; 3 phân biệt giải thích/dự báo.,,,prediction-demo,Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example,https://doi.org/10.1016/j.rmal.2022.100027,published
+pls-evidence-inference-05,pls-evidence-inference,5,45,Writing reproducible methods and results,Viết phương pháp và kết quả theo chuẩn tái lập,Prepare transparent reporting with evidence and limitations.,"Xây báo cáo nghiên cứu có căn cứ, đủ bằng chứng và thận trọng.","## Reporting template
+Design and sample/power/ethics; measurement by model type; structural coefficients, CIs, VIF, R²/f²; indirect/interaction effects as required; prediction against benchmarks; robustness and limitations.
+
+## Reproducibility
+Report software, bootstrap settings, CI/test convention, exclusions, missingness and multiplicity. Single-factor or VIF tests cannot eliminate common-method-bias concerns; consider design and defensible sensitivity analysis. Causal identification needs more than statistical significance.
+
+## Example (synthetic)
+“SQ was positively associated with TR (β=.40, 95% CI [.15,.62]); cross-sectional design limits causal inference.” Replace with actual output before manuscript submission.
+
+## Source
+Kante and Michel Tables 5–9 provide a reporting audit; cross-check paper tables and abstracts.
+
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","## Tầng 1
+Kết quả tốt không phải tất cả p<0,05. Người đọc cần biết vì sao chọn phương pháp, dữ liệu từ đâu, mô hình có hợp lệ không, ước lượng bất định ra sao.
+
+## Tầng 2 — Khung viết
+1. Design: mục tiêu, đơn vị phân tích, thu mẫu, power và ethics. 2. Measurement: đánh giá theo loại, reliability/validity hoặc formative checks. 3. Structural: collinearity, β, CI, f², R²; mediation/moderation theo câu hỏi. 4. Prediction: kết quả benchmark nếu phù hợp. 5. Robustness: đặc tả thay thế có lý thuyết, missing, controls, heterogeneity, hạn chế.
+
+## Tầng 3
+Báo thiết lập bootstrap, seed khi có, phiên bản phần mềm, test một/hai phía, phương pháp CI, hiệu chỉnh nhiều kiểm định khi cần. Báo cáo missingness, exclusions, sample flow; CMB không thể loại trừ chỉ bằng Harman hoặc một VIF; cân nhắc thiết kế theo thời điểm/nguồn, marker/control có căn cứ. Endogeneity và causality cần thiết kế nhận dạng, không giải quyết bằng p-value.
+
+## Mẫu câu giả lập
+“SQ liên hệ dương với TR (β=0,40, CI 95% [0,15;0,62]); mức độ tác động cần diễn giải trong bối cảnh và không suy nguyên nhân từ thiết kế cắt ngang.” Chỉ dùng số của chính phân tích khi viết bài thật.
+
+## Nguồn
+Kante & Michel (2023), Tables 5–9: audit 21 nghiên cứu; Hair et al. (2020) và Hair & Alamer (2022) là gợi ý quy trình. Bài công bố có thể có lỗi; luôn đối chiếu bảng, hình và abstract.
+
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291
+[03] Hair, J. F., Howard, M. C., & Nitzl, C. (2020). Assessing measurement model quality in PLS-SEM using confirmatory composite analysis. Journal of Business Research, 109, 101–110. https://doi.org/10.1016/j.jbusres.2019.11.069
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","Write a 350–500 word methods/results note using actual synthetic-data outputs, tables, one limitation and one robustness plan.","Viết 350–500 từ Methods & Results (tiếng Việt hoặc Anh) theo output SQ/TR/IN; đính kèm bảng đo lường và đường dẫn, một hạn chế, một đề xuất robustness.",2 design; 3 measurement; 3 structural/CI; 2 transparency.,2 thiết kế; 3 đo lường; 3 cấu trúc/CI; 2 minh bạch.,,,pls-sem-demo,Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review,https://doi.org/10.1016/j.chbr.2023.100291,published
+pls-evidence-advanced-01,pls-evidence-advanced,1,65,"Parallel, serial and moderated mediation","Trung gian song song, nối tiếp và có điều tiết",Decompose pathways and test conditional indirect effects.,Phân rã các đường gián tiếp và kiểm tra hiệu ứng gián tiếp có điều kiện.,"## Worked hypothetical model
+M1=a1X+a3XW+...; M2=a2X+dM1+...; Y=c′X+b1M1+b2M2+... . With a1=.40,a3=.10,d=.50,b2=.60, serial g(W)=(.40+.10W)*.50*.60 = .09,.12,.15 at W=−1,0,+1. Index=.03, contrast=.06; bootstrap the function, not differences between p labels.
+
+## Evidence
+Le and Ngoc Table 6 reports conditional serial effects .02, .03, .04 with respective CIs [.01,.04], [.01,.05], [.01,.07]; preference-only CI at low norms crosses zero. The real model has additional interactions. Zhao et al. (2025) illustrates parallel mediators and decisions that need auditing.
+
+## Advanced
+Report specific paths separately; multiple moderated steps can make g nonlinear. Account for covariance in resampling; causal mechanisms require stronger identification.
+
+[05] Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118
+[08] Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001","## Tầng 1
+Hai trung gian song song là hai tuyến đường khác nhau từ X đến Y. Nối tiếp là X → M1 → M2 → Y. Khi W đổi độ mạnh bước đầu, cả tuyến đường nối tiếp thay đổi.
+
+## Tầng 2 — Ví dụ giả lập
+M1=a1X+a3XW+...; M2=a2X+dM1+...; Y=c′X+b1M1+b2M2+... . Giả sử a1=0,40, a3=0,10, d=0,50, b2=0,60; g(W)=(0,40+0,10W)×0,50×0,60. Tại W=−1,0,+1: g=0,09;0,12;0,15. Index (trong mô hình này) a3×d×b2=0,03. Bootstrap CI của index hoặc contrast g(+1)−g(−1)=0,06, không suy từ chênh lệch p-value. Các đường song song như (a1+a3W)×b1, a2×b2 cần báo riêng.
+
+## Case thật 1
+Le & Ngoc (2024), Table 6: serial indirect 0,02 [0,01;0,04], 0,03 [0,01;0,05], 0,04 [0,01;0,07] ở 3 mức SN. Nhánh BP ở SN thấp chứa 0. Đọc tương tác lên PBQ và BP ở mục 4.2.3; mô hình thật có nhiều tương tác hơn ví dụ đơn giản.
+
+## Case thật 2
+Zhao et al. (2025) phân tích hai mediators affectivity/arousal. Bảng 5 có bất nhất giữa ký hiệu ý nghĩa và quyết định theo VAF; đọc CI nếu có. 
+
+## Tầng 3
+Hiệu ứng gián tiếp có điều kiện phụ thuộc các đường tương tác nào thực sự được đặc tả. Nếu nhiều bước bị điều tiết, g(W) không nhất thiết tuyến tính. Phải bootstrap lại toàn bộ hàm, giữ covariance giữa các hệ số. Khảo sát tự báo cáo không xác định được cơ chế nhân quả nếu không kiểm soát confounding và thứ tự.
+
+[05] Le, T.-M. H., & Ngoc, B. M. (2024). Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model. Computers in Human Behavior, 153, 108100. https://doi.org/10.1016/j.chb.2023.108100
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118
+[08] Garg, P., Raj, R., Kumar, V., Singh, S., Pahuja, S., & Sehrawat, N. (2023). Elucidating the role of consumer decision making style on consumers’ purchase intention: The mediating role of emotional advertising using PLS-SEM. Journal of Economy and Technology, 1, 108–118. https://doi.org/10.1016/j.ject.2023.10.001","Draw specific indirect paths, calculate g and index, explain the contrast, compare source [05] Table 6, and formulate a conditional mediation hypothesis.","Vẽ 3 đường gián tiếp riêng, tính g và index, giải thích contrast, rồi đối chiếu Bảng 6 nguồn [05]. Viết giả thuyết cho một moderated mediation không dùng từ nhân quả.",4 computations; 3 paths; 3 inference and limitations.,4 phép tính; 3 xác định đường; 3 kiểm định và giới hạn.,,,,Consumption-related social media peer communication and online shopping intention among Gen Z consumers: A moderated-serial mediation model,https://doi.org/10.1016/j.chb.2023.108100,published
+pls-evidence-advanced-02,pls-evidence-advanced,2,55,Nonlinearity and thresholds: testing an inverted U,Phi tuyến và ngưỡng: kiểm định chữ U ngược,"Check turning point, observed support and endpoint slopes.","Kiểm tra điểm ngoặt, miền hỗ trợ dữ liệu và độ dốc tại hai đầu.","## Synthetic example
+Y=2+.8X−.2X². Derivative=.8−.4X; turning point X*=2. For X=0…4, Y=2,2.6,2.8,2.6,2; endpoint slopes .8 and −.8. If the observed range ends at 1.5, the declining portion is unobserved.
+
+## Inference
+Use justified squared terms; report scaling, quadratic coefficient, endpoint slope inference and turning-point uncertainty. Compare linear models and inspect influence. Plot observed support and uncertainty; no unsupported extrapolation.
+
+## Case
+Zhao, Khaliq and Chu report a negative quadratic term −.154 (t=8.354), using a two-wave 660-case survey and separate macro HDFE evidence. Do not confuse individual and country estimands.
+
+[09] Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299","## Tầng 1
+Thêm nỗ lực có thể làm tăng hiệu suất đến một mức rồi giảm vì quá tải. Mô hình tuyến tính chỉ có một độ dốc nên bỏ sót.
+
+## Tầng 2 — Ví dụ giả lập
+Y=2+0,8X−0,2X², X trong [0;4]. dY/dX=0,8−0,4X; điểm ngoặt X*=−0,8/(2×−0,2)=2. Y tại X=0,1,2,3,4 là 2;2,6;2,8;2,6;2. Độ dốc tại 0 =0,8; tại 4=−0,8. Đường cong đạt đỉnh trong miền dữ liệu. Nếu X thực chỉ từ 0 đến 1,5, không quan sát được phần giảm, dù b2 âm.
+
+## Tầng 3
+Chuẩn hóa/center X trước khi tạo squared term nếu phù hợp và ghi rõ thang dùng tính điểm ngoặt. Kiểm định b2, độ dốc trái/phải, CI điểm ngoặt (bootstrap/delta phù hợp), so sánh mô hình tuyến tính; đồ thị kèm vùng dữ liệu và CI, kiểm tra outlier/leverage. Không ngoại suy ngoài miền hỗ trợ. Kiểm tra phi tuyến có căn cứ thay vì thử nhiều dạng đến khi significant.
+
+## Case thật
+Zhao, Khaliq & Chu (2026), Bảng 3: EC → SPI thành phần phi tuyến β=−0,154 (t=8,354). Hai đợt khảo sát 660 người ở 3 nước; nghiên cứu cấp quốc gia HDFE trên 160 nước là bằng chứng ở cấp khác. Không trộn hệ số giữa hai cấp hay suy ra cá nhân từ dữ liệu quốc gia.
+
+[09] Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299","Plot the five points, calculate turning point and endpoint slopes, explain restricted support, and plan coefficient/turning-point inference.","Vẽ đồ thị giả lập 5 điểm, tính điểm ngoặt và hai độ dốc; giải thích nếu miền quan sát [0;1,5]. Lập kế hoạch test b2 và CI điểm ngoặt.",4 computation; 3 support/plot; 3 inference strategy.,4 tính; 3 miền và đồ thị; 3 chiến lược inference.,,,,From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention,https://doi.org/10.1016/j.jenvman.2026.130299,published
+pls-evidence-advanced-03,pls-evidence-advanced,3,60,MICOM and reflective measurement invariance,MICOM và bất biến đo lường phản xạ,"Select invariance tests for paths, composite means or latent means.","Chọn kiểm định theo mục đích so sánh đường dẫn, composite means hay latent means.","## MICOM sequence
+1. Configural invariance: same specification, indicators, coding and algorithm. 2. Compositional invariance via permutation of composites. 3. Equality of composite means and variances. Steps 1+2 support partial MICOM invariance for appropriate path comparisons; all three give full composite invariance. This does not automatically establish factor intercept invariance.
+
+## Reflective extension
+Liengaard proposes tests for reflective measurement parameters, latent means, multiple groups and longitudinal samples, with simulation and large-sample rejection guidance. Choose the method from the actual estimand.
+
+## Failure
+If composition is not invariant, investigate translation, specification and substantive magnitude; restrict claims rather than forcing deletion. Plan group-specific power and dependent-data resampling when needed.
+
+[10] Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581
+[11] Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539
+[09] Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299","## Tầng 1
+Một chiếc cân nhảy số khác nhau giữa hai quốc gia có thể tạo chênh lệch giả. Trong SEM, thang đo cũng phải đủ tương đương trước khi so sánh.
+
+## Tầng 2 — MICOM
+Bước 1 configural: cùng chỉ báo, xử lý dữ liệu, thuật toán, đặc tả ở các nhóm. Bước 2 compositional: permutation kiểm tra tương đương thành phần composite (correlation c của scores/weights theo quy trình; c không khác 1 theo kiểm định). Bước 3 kiểm tra equality của composite means và variances theo permutation. Bước 1+2 là partial measurement invariance trong MICOM, cho phép cân nhắc so sánh đường dẫn phù hợp; thêm bước 3 đạt full composite invariance. Không suy factor intercept invariance từ đây.
+
+## Tầng 3 — Liengaard
+Liengaard (2024) đề xuất phương pháp kiểm định tham số đo phản xạ; mở rộng mục tiêu latent means, nhiều nhóm đồng thời và longitudinal. Mô phỏng xem cỡ mẫu, độ lệch và các tình huống bác bỏ; khi mẫu lớn, sai lệch nhỏ có thể bị phát hiện. Phân biệt invariance phục vụ đường dẫn, metric/scalar cho mô hình nhân tố và mục tiêu composite.
+
+## Tình huống giả định
+Nhóm A/B dùng cùng thang nhưng hệ số thành phần không tương đương. Không báo MGA như khác biệt thực chất cho thang đó; nghiên cứu nguyên nhân dịch thuật, đặc tả, phân phối, đánh giá độ lớn; trình bày không đạt và cân nhắc phạm vi so sánh còn bảo vệ được.
+
+## Thiết kế
+Lập nhóm trước theo lý thuyết, chọn mẫu đủ từng nhóm, bảo đảm phép đo giống nhau; dùng đúng thuật toán của nguồn chứ không giả lập rằng MICOM là kiểm định CFA. Dataset cơ bản Academy không chứa nhóm nên bài chỉ có bài tập thiết kế.
+
+[10] Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581
+[11] Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539
+[09] Zhao, H., Khaliq, N., & Chu, Y. (2026). From beliefs to curvilinear behavioral effects: Mapping the drivers of sustainable purchase intention. Journal of Environmental Management, 413, 130299. https://doi.org/10.1016/j.jenvman.2026.130299","Design a three-country study, make a MICOM decision matrix, handle a hypothetical failed step 2, and distinguish mean targets.","Thiết kế nghiên cứu A/B/C với cùng thang đo, lập ma trận MICOM 3 bước, mô tả kết quả giả định không đạt bước 2 và lựa chọn hành động. Phân biệt composite means với latent means.",3 steps; 4 failure handling; 3 estimand distinction.,3 bước; 4 xử lý không đạt; 3 phân biệt estimand.,,,,Measurement invariance testing in partial least squares structural equation modeling,https://doi.org/10.1016/j.jbusres.2024.114581,published
+pls-evidence-advanced-04,pls-evidence-advanced,4,55,Multigroup analysis and multiplicity control,MGA nhiều nhóm và kiểm soát sai số,"Use overall tests, pairwise contrasts and multiplicity adjustments.","Kiểm định tổng thể, chênh lệch cặp, Bonferroni/Holm và quyết định có căn cứ.","## Hypothetical p-values
+Three pairs: .012,.022,.110. Bonferroni .05/3=.0167 rejects only the first; Holm sorted compares to .0167,.025,.05 and rejects first two. Prespecify the family and procedure, not a favorable method after seeing the results.
+
+## Process
+Check invariance and per-group power; choose an overall test aligned with the null (OTG or NDT in Cheah et al.), then planned pairwise contrasts; report Δβ, CI and adjusted decisions. A significant within-group coefficient versus a nonsignificant one is not a difference test.
+
+## Source
+Cheah et al. Fig. 2 and Tables 6–8 show the workflow and changes after multiplicity correction. Liengaard discusses reflective invariance.
+
+[11] Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539
+[10] Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581","## Tầng 1
+A có β=0,50, B=0,30, C=0,20. Nhìn thấy chênh lệch không có nghĩa chênh lệch có ý nghĩa. Cần kiểm định trực tiếp βA−βB.
+
+## Tầng 2 — Giả lập
+Ba nhóm → 3 cặp. p chưa hiệu chỉnh của 3 contrast A–B=0,012, A–C=0,022, B–C=0,110. Bonferroni α*=0,0167: chỉ A–B đạt. Holm: sắp p tăng, so p1 với 0,05/3=0,0167 (đạt), p2 với 0,05/2=0,025 (đạt), p3 với 0,05 (không); A–B, A–C đạt. Ghi rõ họ kiểm định, chọn phương pháp trước phân tích, không chọn sau để có nhiều kết quả.
+
+## Tầng 3
+Precheck invariance và cỡ mẫu/power mỗi nhóm. Cheah et al. (2023) trình bày OTG (global group differences) và NDT (distance-based) với giả thuyết không có thể khác nhau. Dùng test tổng thể theo câu hỏi, rồi contrast theo kế hoạch, báo Δβ, CI, p đã hiệu chỉnh. Không khẳng định A khác B vì A significant còn B không. Không biến moderator liên tục thành nhóm một cách tùy tiện.
+
+## Case
+Hình 2 và Tables 6–8 của Cheah et al. minh họa Erasmus và các khác biệt cặp mất ý nghĩa sau hiệu chỉnh. Liengaard đề xuất phương pháp bất biến phản xạ đa nhóm; đừng xem đó là phần mềm mặc định có sẵn.
+
+## Thực hành
+Lập bảng Group, n, β, CI, Δβ, raw p, adjusted p/threshold, decision, invariance. Báo phạm vi của họ kiểm định, nhất là có nhiều đường dẫn.
+
+[11] Cheah, J.-H., Amaro, S., & Roldán, J. L. (2023). Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations. Journal of Business Research, 156, 113539. https://doi.org/10.1016/j.jbusres.2022.113539
+[10] Liengaard, B. D. (2024). Measurement invariance testing in partial least squares structural equation modeling. Journal of Business Research, 177, 114581. https://doi.org/10.1016/j.jbusres.2024.114581","Apply both adjustments, calculate pairs for four groups, draft a results table including invariance and adjusted p-values.",Phân tích 3 p giả lập bằng Bonferroni và Holm; tính số cặp cho 4 nhóm; thiết kế một bảng kết quả MGA báo cả bất biến và điều chỉnh p.,4 calculations; 3 family design; 3 table.,4 tính/decision; 3 thiết kế họ; 3 bảng.,,,,"Multigroup analysis of more than two groups in PLS-SEM: A review, illustration, and recommendations",https://doi.org/10.1016/j.jbusres.2022.113539,published
+pls-evidence-advanced-05,pls-evidence-advanced,5,60,Hybrid PLS-SEM–ANN: leakage-safe evaluation,Hybrid PLS-SEM–ANN: thiết kế đánh giá không rò rỉ,"Separate structural inference from prediction, design nested CV and baselines.","Tách vai trò cấu trúc và dự báo, thiết kế nested CV và baseline.","## Evidence
+Sharma et al. use 483 responses and 10-fold ANN validation; Table 8 mean train/test RMSE is .440/.403. This alone does not establish a gain over simple models.
+
+## Recommended pipeline
+Hold out evaluation data first. Within each training fold fit imputation, scaling, SEM scoring/selection; tune ANN only in inner folds; transform test using training parameters. Compare mean, linear and ANN on identical splits, report error distribution and uncertainty. Importance is predictive, not causal.
+
+## Hypothetical comparison
+LM=.90, ANN=.82 gives an 8.9% RMSE reduction. ANN train=.81/test=1.15 suggests checking overfit. These are not article results.
+
+## Critical issue
+Full-sample latent scores or selection before CV can leak information. Report preprocessing, architecture, random seed, folds, tuning and benchmarks.
+
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027","## Tầng 1
+SEM giống bản đồ lý thuyết: lý giải đường liên hệ. ANN giống bộ dự báo có khả năng học hàm phức tạp. Ghép hai công cụ không tự động tốt hơn.
+
+## Tầng 2
+Sharma et al. (2021) sử dụng 483 phản hồi, mô hình bậc cao và ANN 10-fold. Bảng 8: RMSE train 0,440; test 0,403. Các biến đưa ANN và điểm số phải xem ở mục 4.12; không lấy β SEM để suy importance ANN.
+
+## Tầng 3 — Pipeline khuyến nghị
+1. Khóa validation/test ngoài trước khi chọn biến. 2. Trong mỗi outer-training set, fit imputation, scaling, SEM score/weights, selection. 3. Inner folds tune số neuron, regularization, activation, learning settings, early stopping; chọn theo metric xác định trước. 4. Refit outer train, transform outer test bằng thông số fit train (không fit lại test). 5. Báo RMSE/MAE và biến thiên, cùng split cho mean/linear/ANN. 6. Chỉ dùng permutation importance/SHAP theo dữ liệu holdout và giải thích đây là importance dự báo, không nhân quả.
+
+## Ví dụ giả định
+LM RMSE=0,90, ANN=0,82 trên cùng holdout; giảm (0,90−0,82)/0,90=8,9%. Nếu ANN=0,81 train và 1,15 test, phải kiểm tra overfit. Các số này không lấy từ bài báo.
+
+## Phản biện
+Nếu lấy điểm latent fit toàn mẫu hoặc chọn đầu vào từ p-value toàn mẫu rồi CV, test bị rò rỉ; thực hiện feature/score estimation trong fold. Báo cả thất bại và chi phí độ phức tạp. Dữ liệu prediction-demo dùng thực hành pipeline; không phải dữ liệu Sharma.
+
+[07] Sharma, A., Dwivedi, Y. K., Arya, V., & Siddiqui, M. Q. (2021). Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach. Computers in Human Behavior, 124, 106919. https://doi.org/10.1016/j.chb.2021.106919
+[12] Hair, J., & Alamer, A. (2022). Partial Least Squares Structural Equation Modeling (PLS-SEM) in second language and education research: Guidelines using an applied example. Research Methods in Applied Linguistics, 1, 100027. https://doi.org/10.1016/j.rmal.2022.100027",Plan five outer/three inner folds on prediction-demo; compare mean/linear/ANN if software allows or submit pseudocode. Report holdout error and leakage controls.,"Với prediction-demo, lập 5 outer folds, kế hoạch 3 inner folds; so mean/linear/ANN nếu có công cụ, hoặc viết pseudocode. Báo RMSE ngoài mẫu; ghi ngăn leakage.",4 pipeline; 3 benchmark; 3 noncausal interpretation.,4 pipeline; 3 benchmark; 3 diễn giải không nhân quả.,,,prediction-demo,Does SMS advertising still have relevance to increase consumer purchase intention? A hybrid PLS-SEM-neural network modelling approach,https://doi.org/10.1016/j.chb.2021.106919,published
+pls-evidence-advanced-06,pls-evidence-advanced,6,65,Hybrid PLS-SEM–fsQCA: configurations and asymmetry,Hybrid PLS-SEM–fsQCA: cấu hình và bất đối xứng,Calculate consistency/coverage and plan asymmetric truth-table analysis.,"Tính consistency/coverage, dựng truth table và kiểm tra đối lập high/low.","## Worked example
+X=[.8,.6,.2], Y=[.9,.5,.3]. Sum min=1.5; necessity consistency=1.5/1.7=.882; sufficiency consistency=1.5/1.6=.938; raw sufficiency coverage=.882. These three synthetic cases illustrate arithmetic only. Negation=1−Y; AND=min, OR=max.
+
+## Procedure
+Justify calibration anchors; examine truth-table frequency, consistency, PRI, contradictions and remainders; report solutions and raw/unique/overall coverage, consistency and sensitivity. Analyze high and low outcomes separately.
+
+## Source audit
+Akter et al. Table 5 H5b unsupported. Table 9 necessity values .807 and .642 fall below .90; Tables 10/11 report six/four configurations. Do not confuse set coverage with R² or infer moderation from configurations.
+
+## Practice data
+The 48-case Academy dataset has simulated set memberships, not raw Likert values. Calculate configurations without re-calibrating blindly.
+
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381","## Tầng 1
+Hai doanh nghiệp có thể cùng đạt thành công: A có readiness+resources; B có readiness+support. SEM hỏi quan hệ trung bình có điều kiện; fsQCA hỏi tổ hợp nào gần đủ/cần để đạt outcome.
+
+## Tầng 2 — Bảng giả lập 3 trường hợp
+X=[0,8;0,6;0,2], Y=[0,9;0,5;0,3]. min(X,Y)=[0,8;0,5;0,2], tổng 1,5. Necessity consistency=1,5/1,7=0,882; sufficiency consistency=1,5/1,6=0,938; sufficiency raw coverage=1,5/1,7=0,882. Đây là số ví dụ về một điều kiện/cấu hình, không suy kết luận khoa học với 3 case. Phủ định ~Y=1−Y; AND=min, OR=max.
+
+## Tầng 3
+Calibration cần neo full membership, crossover, full nonmembership có ý nghĩa nội dung; kiểm tra phân bố quanh 0,5; chọn frequency, consistency, PRI, xử lý contradictory rows, logical remainders, directional expectations. Báo complex/intermediate/parsimonious theo mục tiêu, coverage/consistency từng nghiệm và toàn bộ, độ nhạy đối với calibration/thresholds, phân tích ~Y riêng.
+
+## Case phản biện
+Akter et al. (2024) Table 5 H5b không ủng hộ moderation. Table 9 consistency necessity HDM=0,807, enjoyment=0,642 dưới 0,90; Table 10/11 báo sáu/bốn nghiệm, overall consistency 0,796/0,768. Không nhắc lại tuyên bố cần có moderation chỉ từ abstract. Coverage không phải R², consistency không phải p-value.
+
+## Dataset
+fsqca-demo có 48 case giả lập với membership sẵn [0,1], không hiệu chỉnh lại như raw Likert. Xây min(readiness,resources), min(readiness,support); tính riêng X→outcome và X→~outcome. Chọn ngưỡng thử nghiệm, ghi rõ đây là bài tập tổng hợp.
+
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381",Compute the example and two configurations using MIN; compare high/low outcome consistency and coverage; design sensitivity checks; audit Tables 9–11.,"Tính ví dụ 3 case, dùng Excel MIN cho readiness*resources và readiness*support, tính consistency/coverage với Y và ~Y; làm bảng độ nhạy. Đối chiếu Bảng 9–11 nguồn [13].",4 calculations; 3 truth table/robustness; 3 critique.,4 tính; 3 truth table/robustness; 3 phản biện.,,,fsqca-demo,The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches,https://doi.org/10.1016/j.joitmc.2024.100381,published
+pls-evidence-advanced-07,pls-evidence-advanced,7,60,Critical evidence synthesis and advanced research design,Đọc phản biện 14 bài và xây nghiên cứu hàn lâm,"Build an evidence matrix, audit sources and design reproducible research.","Thực hiện evidence matrix, đối chiếu nguồn và xây đề cương có thể tái lập.","## Reading protocol
+Read purpose/model, then design and measurement/results, then limitations. Distinguish reported findings from editorial interpretation. Create an evidence matrix across the 14 Paper Insights.
+
+## Evidence groups
+Methods [01,03,10,11,12,14]; SME/data/consumer [04,06,08,02]; advanced [05,07,09,13]. Record DOI, design, sample, measurement, coefficients/CIs, prediction, limitations and open questions.
+
+## Review discipline
+Kante and Michel use PRISMA 2020 on 21 papers. The present curated 14-paper collection is not a systematic review. A true SLR needs protocol, search, eligibility, screening, extraction, appraisal and transparent synthesis.
+
+## Audit
+Check [13] unsupported H5b against abstract; [02] discrepancies across text/table; [06] p=.054 decision; [01] abstract-only coverage. Do not speculate about author motives. Capstone: propose a defensible Vietnamese study and a reproducible analysis plan without inventing findings.
+
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094","## Tầng 1
+Đọc paper có ba lượt: lượt 1 câu hỏi và mô hình; lượt 2 thiết kế/thang đo/kết quả; lượt 3 phản biện có bằng chứng. Ghi chính xác phần nào là kết quả tác giả, phần nào là nhận định biên tập.
+
+## Tầng 2
+Mở 14 Paper Insights. Nhóm phương pháp: [01], [03], [10], [11], [12], [14]. Nhóm ứng dụng SME/data/consumer: [04], [06], [08], [02]. Nhóm nâng cao: [05], [07], [09], [13]. Tạo ma trận: DOI, năm, lý thuyết, đơn vị, mẫu, phương pháp, mô hình đo, giá trị phân biệt, cách bootstrap, effect/CI, prediction, phát hiện, giới hạn, câu hỏi mở.
+
+## Tầng 3
+Kante & Michel tổng hợp 21 bài với PRISMA 2020; phân biệt systematic review và tập đọc có chủ đích. Bộ 14 bài thầy cung cấp là curated learning set, không phải mẫu systematic review đầy đủ. Để viết SLR: protocol, database/query/date, eligibility, dedup, screening, extraction, appraisal, synthesis, PRISMA flow; lưu lý do loại. Không tạo DOI, citation metrics, Q1 hoặc novelty chưa kiểm chứng.
+
+## Bài audit
+[13] abstract nói moderation nhưng Table 5 p=0,983. [02] phần mô tả p không khớp t của CA→BAr và quyết định VAF cần kiểm chứng. [06] p=0,054 marked supported. Trình bày đúng nguồn và ngữ cảnh, không quy kết động cơ. [01] chỉ abstract nên cần full text trước claims nâng cao.
+
+## Capstone
+Đề xuất mô hình nghiên cứu tại Việt Nam, lập power/design, kế hoạch đo/cấu trúc, một kỹ thuật nâng cao phù hợp (không bắt buộc làm hybrid), kiểm tra độ bền và giới hạn. Viết 1 trang phương pháp và một bảng kết quả template, không bịa dữ liệu. Lưu citations DOI và phiên bản phân tích; không phát tán PDF nguồn không rõ quyền.
+
+[14] Kante, M., & Michel, B. (2023). Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review. Computers in Human Behavior Reports, 10, 100291. https://doi.org/10.1016/j.chbr.2023.100291
+[01] Ringle, C. M., Sarstedt, M., Sinkovics, N., & Sinkovics, R. R. (2023). A perspective on using partial least squares structural equation modelling in data articles. Data in Brief, 48, 109074. https://doi.org/10.1016/j.dib.2023.109074
+[13] Akter, T., Uddin, M. S., Rahman, R., Uddin, M. S., Islam, M. R., Faisal-E-Alam, M., & Rahman, M. M. (2024). The moderating effect of system quality on the relationship between customer satisfaction and purchase intention: PLS-SEM & fsQCA approaches. Journal of Open Innovation: Technology, Market, and Complexity, 10, 100381. https://doi.org/10.1016/j.joitmc.2024.100381
+[02] Zhao, Z., Omar, N. A., & Zaki, H. O. (2025). Appraisal factors of sustainable purchase intentions in online shopping platform context: PLS-SEM with theory extensions. Journal of Retailing and Consumer Services, 82, 104118. https://doi.org/10.1016/j.jretconser.2024.104118
+[06] Zulu, V. M., & Nkuna, A. M. (2022). Data modelling of subsistence retail consumer purchase behavior in South Africa. Data in Brief, 42, 108094. https://doi.org/10.1016/j.dib.2022.108094","Build a 14-row matrix; select two method papers, two applications and one inconsistency. Submit a two-page research proposal and method-choice justification.","Tạo evidence matrix 14 dòng; chọn 2 bài phương pháp, 2 bài ứng dụng, 1 bài có bất nhất. Viết đề cương 2 trang và nêu lý do dùng hoặc không dùng kỹ thuật nâng cao. Nộp ma trận và checklist.",3 matrix; 3 source audit; 3 proposal; 1 transparency.,3 ma trận; 3 audit nguồn; 3 đề cương; 1 minh bạch và giới hạn.,,,,Use of partial least squares structural equation modelling (PLS-SEM) in privacy and disclosure research on social network sites: A systematic review,https://doi.org/10.1016/j.chbr.2023.100291,published
